@@ -55265,5 +55265,52 @@
         "Wikitongues"
       ]
     }
+  },
+  {
+    "id": "LkRTgalTIWo",
+    "url": "https://www.youtube.com/watch?v=LkRTgalTIWo",
+    "duration_seconds": 30,
+    "upload_date": "2026-09-28",
+    "license": "ALL_RIGHTS_RESERVED",
+    "content_type": "oral_history",
+    "primary_language": {
+      "standards": {
+        "iso639_3": "cor",
+        "glottocode": "corn1251",
+        "bcp47": "kw"
+      },
+      "speaker_claim": null,
+      "wikitongues_classification": "Cornish",
+      "wikitongues_lineage": null,
+      "autonym": "Kernewek"
+    },
+    "additional_languages": [],
+    "speakers": [
+      {
+        "name": "Elizabeth",
+        "role": "native",
+        "origin": null
+      }
+    ],
+    "provenance": {
+      "country_code": null,
+      "country_name": null,
+      "region": null,
+      "city": null,
+      "recorded_by": null,
+      "recording_date": null
+    },
+    "transcription": {
+      "has_subtitles": false,
+      "available_subtitles": [],
+      "native_text": null,
+      "english_translation": null
+    },
+    "raw_metadata": {
+      "title": "Elizabeth speaking Cornish",
+      "tags": [
+        "Wikitongues"
+      ]
+    }
   }
 ]
