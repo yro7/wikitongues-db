@@ -60,6 +60,7 @@ export interface VideoData {
   url: string;
   duration_seconds: number;
   upload_date: string;
+  /** CONFLICTING_DECLARATIONS preserves unresolved source conflicts and is excluded from CC filters. */
   license: string;
   content_type: string;
   primary_language: LanguageData;

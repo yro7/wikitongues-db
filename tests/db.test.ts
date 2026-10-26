@@ -284,10 +284,13 @@ describe('WikitonguesDB API', () => {
     const custom = WikitonguesDB.fromRecords([
       { ...source, id: 'attribution', license: 'CC_BY' },
       { ...source, id: 'restricted', license: 'ALL_RIGHTS_RESERVED' },
+      { ...source, id: 'conflicting', license: 'CONFLICTING_DECLARATIONS' },
     ]);
 
     expect(custom.query().creativeCommonsOnly().all().ids).toEqual(['attribution']);
     expect(custom.query().license('CC_BY').all().ids).toEqual(['attribution']);
+    expect(custom.get('conflicting')!.isCreativeCommons).toBe(false);
+    expect(custom.query().license('CONFLICTING_DECLARATIONS').all().ids).toEqual(['conflicting']);
   });
 
   it('should support subtitles filtering', () => {
