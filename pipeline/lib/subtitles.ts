@@ -31,6 +31,12 @@ export interface AvailableSubtitles {
   automatic: string[];
 }
 
+/** Correct a publisher-confirmed track label while retaining its upstream code for download. */
+export function resolveSubtitleLanguage(videoId: string, trackLanguage: string): string {
+  // The description explicitly says the "English" captions are actually Andriese (nap).
+  return videoId === 'M2genaU2tj0' && trackLanguage === 'en' ? 'nap' : trackLanguage;
+}
+
 /**
  * Discovers available manual subtitles and automatic captions for a video.
  */

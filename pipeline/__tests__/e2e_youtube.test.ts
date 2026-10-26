@@ -15,12 +15,18 @@ import { parseVttToCleanText } from '../lib/vtt_parser';
 import { parseIso8601Duration, getUploadsPlaylistId, fetchPlaylistVideoIds, WIKITONGUES_CHANNEL_ID } from '../lib/youtube_api';
 import { getYouTubeApiKey } from '../lib/env';
 import { EXCLUDED_VIDEO_IDS } from '../lib/exclusions';
+import { resolveSubtitleLanguage } from '../lib/subtitles';
 
 const ROOT_DIR = path.resolve(__dirname, '../..');
 const RAW_JSONL_PATH = path.join(ROOT_DIR, 'data/raw/wikitongues_youtube_raw.jsonl');
 const NORMALIZED_JSON_PATH = path.join(ROOT_DIR, 'data/processed/wikitongues_normalized.json');
 
 describe('VTT & Duration Parsing', () => {
+  it('uses the publisher-confirmed language of the mislabeled Andriese track', () => {
+    expect(resolveSubtitleLanguage('M2genaU2tj0', 'en')).toBe('nap');
+    expect(resolveSubtitleLanguage('M2genaU2tj0', 'it')).toBe('it');
+    expect(resolveSubtitleLanguage('other-video', 'en')).toBe('en');
+  });
   it('should parse ISO 8601 duration strings accurately', () => {
     expect(parseIso8601Duration('PT1M50S')).toBe(110);
     expect(parseIso8601Duration('PT19M42S')).toBe(1182);
@@ -162,11 +168,6 @@ describe.skipIf(!apiKey)('Live YouTube Channel Coverage E2E (requires YOUTUBE_AP
     }
 
     const missingInRaw = channelVideoIds.filter((id) => !rawIds.has(id));
-    if (missingInRaw.length > 0) {
-      console.warn(`[E2E Notice] Found ${missingInRaw.length} newly published video(s) on YouTube channel not yet in raw dataset:`, missingInRaw);
-    }
-
-    // Pass assertion - if new videos exist on YouTube, warn but verify we have at least 860 covered
-    expect(rawIds.size).toBeGreaterThanOrEqual(862);
+    expect(missingInRaw, 'New channel uploads must be extracted into the raw dataset').toEqual([]);
   }, 30000);
 });

@@ -15,7 +15,7 @@
 
 import * as fs from 'fs';
 import * as path from 'path';
-import { downloadSubtitle } from '../lib/subtitles';
+import { downloadSubtitle, resolveSubtitleLanguage } from '../lib/subtitles';
 import { VideoData } from '../../src/types';
 
 const ROOT_DIR = path.resolve(__dirname, '../..');
@@ -110,7 +110,8 @@ async function main() {
     targetVideos = dataset.filter((v) => {
       const trans = v.transcription;
       if (!trans) return false;
-      if (options.lang === 'en' && trans.english_translation) return false;
+      const actualLanguage = resolveSubtitleLanguage(v.id, options.lang);
+      if (actualLanguage === 'en' && trans.english_translation) return false;
       return (
         trans.has_subtitles === true ||
         (trans.available_subtitles && trans.available_subtitles.length > 0)
@@ -150,12 +151,13 @@ async function main() {
         video.transcription.available_subtitles.push(options.lang);
       }
 
-      if (options.lang === 'en') {
+      const actualLanguage = resolveSubtitleLanguage(video.id, options.lang);
+      if (actualLanguage === 'en') {
         video.transcription.english_translation = result.cleanText;
       } else {
         const iso = video.primary_language.standards.iso639_3;
         const bcp47 = video.primary_language.standards.bcp47;
-        if (options.lang === iso || options.lang === bcp47 || bcp47.startsWith(options.lang)) {
+        if (actualLanguage === iso || actualLanguage === bcp47 || actualLanguage === bcp47.split('-')[0]) {
           video.transcription.native_text = result.cleanText;
         }
       }
