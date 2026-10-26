@@ -88,15 +88,15 @@ lang.iso639_3; lang.glottocode; lang.bcp47; lang.name; // short accessors
 | Metric | Value |
 | :--- | :--- |
 | **Total Curated Videos** | `913` |
-| **Unique Primary ISO 639-3 Languages** | `470` |
-| **Unique ISO Languages, Including Additional Languages** | `490` |
-| **Unique Primary Glottolog Nodes** | `495` (`52` dialect nodes across `83` recordings) |
-| **Unique BCP 47 Language Tags** | `526` |
+| **Unique Primary ISO 639-3 Languages** | `471` |
+| **Unique ISO Languages, Including Additional Languages** | `491` |
+| **Unique Primary Glottolog Nodes** | `509` (`69` dialect nodes across `100` recordings) |
+| **Unique BCP 47 Language Tags** | `527` |
 | **Fully Classified Language Entries (ISO + Glottolog + BCP 47)** | `1,095 / 1,095` (100%, enforced at load time) |
 | **Primary Autonym Fields Populated** | `913 / 913` |
-| **Primary Wikitongues Lineage Labels** | `89` |
+| **Primary Wikitongues Lineage Labels** | `88` |
 | **Identified Recorders** | `504 / 913` (55.2%) |
-| **Recordings with Embedded Transcripts / Translations** | `57` |
+| **Recordings with Embedded Transcripts / Translations** | `69` |
 | **Total Archival Duration** | `63h 10m 11s` (`227,411` seconds) |
 | **Videos with Subtitles / Captions** | `284` |
 | **Runtime Dependencies** | `0` |
@@ -247,6 +247,6 @@ The test suite fails if the committed file is out of date.
 
 ## License & Attribution
 
-Video recordings have mixed reuse declarations, including Creative Commons, public domain, and all-rights-reserved labels. The per-video `license` field preserves these distinctions; `CC_BY` denotes an Attribution declaration whose version was not established. Source declarations that conflict remain documented in the [curation record](reports/dataset-corrections-2026-10-25.md).
+Video recordings have mixed reuse declarations, including Creative Commons, public domain, and all-rights-reserved labels. `CC_BY` denotes an Attribution declaration whose version was not established. `CONFLICTING_DECLARATIONS` identifies contradictory source declarations and is excluded from Creative Commons filters. The declarations and their sources are preserved in the [correction journal](reports/dataset-corrections-2026-10-26.json).
 
 This metadata repository and codebase are licensed under the MIT License.
