@@ -308,6 +308,12 @@
    "type": "L",
    "invertedName": "Balantak"
   },
+  "boa": {
+   "name": "Bora",
+   "scope": "I",
+   "type": "L",
+   "invertedName": "Bora"
+  },
   "bod": {
    "name": "Tibetan",
    "scope": "I",
@@ -1270,12 +1276,6 @@
    "type": "L",
    "invertedName": "Tem"
   },
-  "kdk": {
-   "name": "Numèè",
-   "scope": "I",
-   "type": "L",
-   "invertedName": "Kwényi"
-  },
   "kea": {
    "name": "Kabuverdianu",
    "scope": "I",
@@ -1834,6 +1834,12 @@
    "type": "H",
    "invertedName": "Mandaic, Classical"
   },
+  "mzj": {
+   "name": "Manya",
+   "scope": "I",
+   "type": "L",
+   "invertedName": "Manya"
+  },
   "mzn": {
    "name": "Mazanderani",
    "scope": "I",
@@ -1976,6 +1982,12 @@
    "type": "L",
    "invertedName": "Niuafo'ou"
   },
+  "nus": {
+   "name": "Nuer",
+   "scope": "I",
+   "type": "L",
+   "invertedName": "Nuer"
+  },
   "nya": {
    "name": "Chichewa",
    "scope": "I",
@@ -2111,6 +2123,12 @@
    "scope": "I",
    "type": "L",
    "invertedName": "Panjabi, Western"
+  },
+  "pnt": {
+   "name": "Pontic",
+   "scope": "I",
+   "type": "L",
+   "invertedName": "Pontic"
   },
   "pol": {
    "name": "Polish",
@@ -2619,12 +2637,6 @@
    "part1": "tg",
    "invertedName": "Tajik"
   },
-  "tgs": {
-   "name": "Nume",
-   "scope": "I",
-   "type": "L",
-   "invertedName": "Nume"
-  },
   "tha": {
    "name": "Thai",
    "scope": "I",
@@ -2670,12 +2682,6 @@
    "type": "L",
    "invertedName": "Totonac, Papantla"
   },
-  "tos": {
-   "name": "Highland Totonac",
-   "scope": "I",
-   "type": "L",
-   "invertedName": "Totonac, Highland"
-  },
   "tox": {
    "name": "Tobian",
    "scope": "I",
@@ -2693,6 +2699,12 @@
    "scope": "I",
    "type": "L",
    "invertedName": "Lehali"
+  },
+  "tqt": {
+   "name": "Western Totonac",
+   "scope": "I",
+   "type": "L",
+   "invertedName": "Totonac, Western"
   },
   "trs": {
    "name": "Chicahuaxtla Triqui",
@@ -3153,6 +3165,15 @@
    "latitude": 42.61785268055577,
    "longitude": -115.5557576396946
   },
+  "alsa1241": {
+   "name": "Alsace Low Alemannic",
+   "level": "dialect",
+   "macroarea": "Eurasia",
+   "latitude": 47.0516,
+   "longitude": 8.46419,
+   "familyId": "indo1319",
+   "parentLanguageId": "swis1247"
+  },
   "ambo1250": {
    "name": "Ambonese Malay",
    "level": "language",
@@ -3400,6 +3421,15 @@
    "longitude": 115.79,
    "familyId": "aust1307"
   },
+  "bant1285": {
+   "name": "Banten (Sundanese)",
+   "level": "dialect",
+   "macroarea": "Papunesia",
+   "latitude": -6.89708,
+   "longitude": 107.106,
+   "familyId": "aust1307",
+   "parentLanguageId": "sund1252"
+  },
   "barb1265": {
    "name": "Barbacoan",
    "level": "family",
@@ -3540,6 +3570,21 @@
    "name": "Bookkeeping",
    "level": "family",
    "macroarea": "Africa;Australia;Eurasia;North America;Papunesia;South America"
+  },
+  "bora1262": {
+   "name": "Boran",
+   "level": "family",
+   "macroarea": "South America",
+   "latitude": -1.4327294999999998,
+   "longitude": -72.340983
+  },
+  "bora1263": {
+   "name": "Bora",
+   "level": "language",
+   "macroarea": "South America",
+   "latitude": -2.000259,
+   "longitude": -72.257066,
+   "familyId": "bora1262"
   },
   "bosn1245": {
    "name": "Bosnian Standard",
@@ -4283,6 +4328,15 @@
    "longitude": 25.5577,
    "familyId": "ural1272"
   },
+  "fohr1234": {
+   "name": "Föhr-Amrum",
+   "level": "dialect",
+   "macroarea": "Eurasia",
+   "latitude": 54.6409,
+   "longitude": 8.58489,
+   "familyId": "indo1319",
+   "parentLanguageId": "nort2626"
+  },
   "fonn1241": {
    "name": "Fon",
    "level": "language",
@@ -4543,14 +4597,6 @@
    "latitude": -21.0231,
    "longitude": 20.5655,
    "familyId": "atla1278"
-  },
-  "high1243": {
-   "name": "Highland Totonac",
-   "level": "language",
-   "macroarea": "North America",
-   "latitude": 20.3798,
-   "longitude": -97.6159,
-   "familyId": "toto1251"
   },
   "hili1240": {
    "name": "Hiligaynon",
@@ -5503,6 +5549,14 @@
    "longitude": -4.45437,
    "familyId": "indo1319"
   },
+  "many1261": {
+   "name": "Manya",
+   "level": "language",
+   "macroarea": "Africa",
+   "latitude": 8.56186,
+   "longitude": -9.44257,
+   "familyId": "mand1469"
+  },
   "maor1246": {
    "name": "Maori",
    "level": "language",
@@ -5814,6 +5868,15 @@
    "longitude": 97.4961,
    "familyId": "aust1307"
   },
+  "nica1249": {
+   "name": "Niçard",
+   "level": "dialect",
+   "macroarea": "Eurasia",
+   "latitude": 44.1415,
+   "longitude": 6.82979,
+   "familyId": "indo1319",
+   "parentLanguageId": "occi1239"
+  },
   "nige1257": {
    "name": "Nigerian Pidgin",
    "level": "language",
@@ -6070,21 +6133,13 @@
    "familyId": "mand1469",
    "parentLanguageId": "dann1241"
   },
-  "nume1241": {
-   "name": "Nume",
+  "nuer1246": {
+   "name": "Nuer",
    "level": "language",
-   "macroarea": "Papunesia",
-   "latitude": -14.230149,
-   "longitude": 167.593474,
-   "familyId": "aust1307"
-  },
-  "nume1242": {
-   "name": "Numee",
-   "level": "language",
-   "macroarea": "Papunesia",
-   "latitude": -22.2689,
-   "longitude": 166.705,
-   "familyId": "aust1307"
+   "macroarea": "Africa",
+   "latitude": 8.13911,
+   "longitude": 32.3829,
+   "familyId": "nilo1247"
   },
   "nuyo1238": {
    "name": "Nuyoo",
@@ -6317,6 +6372,14 @@
    "familyId": "indo1319",
    "parentLanguageId": "bulg1262"
   },
+  "pont1253": {
+   "name": "Pontic",
+   "level": "language",
+   "macroarea": "Eurasia",
+   "latitude": 41.266015,
+   "longitude": 36.097421,
+   "familyId": "indo1319"
+  },
   "port1283": {
    "name": "Portuguese",
    "level": "language",
@@ -6414,6 +6477,15 @@
    "latitude": 20.833082,
    "longitude": 92.393968,
    "familyId": "indo1319"
+  },
+  "rohr1238": {
+   "name": "Rohruri",
+   "level": "dialect",
+   "macroarea": "Eurasia",
+   "latitude": 31.0088,
+   "longitude": 77.5317,
+   "familyId": "indo1319",
+   "parentLanguageId": "maha1287"
   },
   "roma1326": {
    "name": "Romansh",
@@ -7497,6 +7569,14 @@
    "longitude": -4,
    "familyId": "indo1319"
   },
+  "west1511": {
+   "name": "Ozumatlán Totonac",
+   "level": "language",
+   "macroarea": "North America",
+   "latitude": 20.4574,
+   "longitude": -97.9486,
+   "familyId": "toto1251"
+  },
   "west2354": {
    "name": "Western Frisian",
    "level": "language",
@@ -7854,6 +7934,9 @@
    },
    "bo": {
     "description": "Tibetan"
+   },
+   "boa": {
+    "description": "Bora"
    },
    "bpa": {
     "description": "Daakaka"
@@ -8352,9 +8435,6 @@
    "kdh": {
     "description": "Tem"
    },
-   "kdk": {
-    "description": "Numèè; Kwényi"
-   },
    "kea": {
     "description": "Kabuverdianu"
    },
@@ -8659,6 +8739,9 @@
    "myz": {
     "description": "Classical Mandaic"
    },
+   "mzj": {
+    "description": "Manya"
+   },
    "mzn": {
     "description": "Mazanderani"
    },
@@ -8732,6 +8815,9 @@
    },
    "num": {
     "description": "Niuafo'ou"
+   },
+   "nus": {
+    "description": "Nuer"
    },
    "nv": {
     "description": "Navajo; Navaho"
@@ -8812,6 +8898,9 @@
    "pnb": {
     "description": "Western Panjabi",
     "macrolanguage": "lah"
+   },
+   "pnt": {
+    "description": "Pontic"
    },
    "ppi": {
     "description": "Paipai"
@@ -9076,9 +9165,6 @@
    "tg": {
     "description": "Tajik"
    },
-   "tgs": {
-    "description": "Nume"
-   },
    "th": {
     "description": "Thai",
     "suppressScript": "Thai"
@@ -9106,9 +9192,6 @@
    "top": {
     "description": "Papantla Totonac"
    },
-   "tos": {
-    "description": "Highland Totonac"
-   },
    "tox": {
     "description": "Tobian"
    },
@@ -9118,6 +9201,9 @@
    },
    "tql": {
     "description": "Lehali"
+   },
+   "tqt": {
+    "description": "Western Totonac"
    },
    "tr": {
     "description": "Turkish",

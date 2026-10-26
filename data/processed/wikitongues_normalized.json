@@ -982,7 +982,7 @@
     "primary_language": {
       "standards": {
         "iso639_3": "frr",
-        "glottocode": "nort2626",
+        "glottocode": "fohr1234",
         "bcp47": "frr"
       },
       "speaker_claim": null,
@@ -3995,7 +3995,7 @@
     "primary_language": {
       "standards": {
         "iso639_3": "bfz",
-        "glottocode": "maha1287",
+        "glottocode": "rohr1238",
         "bcp47": "bfz"
       },
       "speaker_claim": null,
@@ -11491,7 +11491,19 @@
       "wikitongues_lineage": "Aboriginal Australians and Torres Strait Islanders",
       "autonym": "Yumplatok"
     },
-    "additional_languages": [],
+    "additional_languages": [
+      {
+        "standards": {
+          "iso639_3": "eng",
+          "glottocode": "stan1293",
+          "bcp47": "en"
+        },
+        "speaker_claim": null,
+        "wikitongues_classification": "English",
+        "wikitongues_lineage": null,
+        "autonym": "English"
+      }
+    ],
     "speakers": [
       {
         "name": "Anne",
@@ -13110,7 +13122,7 @@
     "primary_language": {
       "standards": {
         "iso639_3": "oci",
-        "glottocode": "occi1239",
+        "glottocode": "nica1249",
         "bcp47": "oc-FR"
       },
       "speaker_claim": null,
@@ -22326,14 +22338,14 @@
     "content_type": "oral_history",
     "primary_language": {
       "standards": {
-        "iso639_3": "tos",
-        "glottocode": "high1243",
-        "bcp47": "tos"
+        "iso639_3": "tqt",
+        "glottocode": "west1511",
+        "bcp47": "tqt"
       },
       "speaker_claim": null,
       "wikitongues_classification": "Totonac",
       "wikitongues_lineage": null,
-      "autonym": "Tachiwin Tutunakú"
+      "autonym": "kintachiuinkan"
     },
     "additional_languages": [],
     "speakers": [
@@ -25212,7 +25224,7 @@
     "primary_language": {
       "standards": {
         "iso639_3": "gsw",
-        "glottocode": "swis1247",
+        "glottocode": "alsa1241",
         "bcp47": "gsw-FR"
       },
       "speaker_claim": null,
@@ -25526,7 +25538,7 @@
     "primary_language": {
       "standards": {
         "iso639_3": "sun",
-        "glottocode": "sund1252",
+        "glottocode": "bant1285",
         "bcp47": "su-ID"
       },
       "speaker_claim": null,
@@ -25861,14 +25873,14 @@
     "content_type": "oral_history",
     "primary_language": {
       "standards": {
-        "iso639_3": "emk",
-        "glottocode": "east2426",
-        "bcp47": "emk"
+        "iso639_3": "mzj",
+        "glottocode": "many1261",
+        "bcp47": "mzj"
       },
       "speaker_claim": null,
       "wikitongues_classification": "Mandingo",
       "wikitongues_lineage": null,
-      "autonym": "Mandi'nka / Maninka"
+      "autonym": "Maninyakan"
     },
     "additional_languages": [],
     "speakers": [
@@ -25921,14 +25933,14 @@
     "content_type": "oral_history",
     "primary_language": {
       "standards": {
-        "iso639_3": "kdk",
-        "glottocode": "nume1242",
-        "bcp47": "kdk"
+        "iso639_3": "boa",
+        "glottocode": "bora1263",
+        "bcp47": "boa"
       },
       "speaker_claim": null,
       "wikitongues_classification": "Booráá",
       "wikitongues_lineage": null,
-      "autonym": "Booráá / Kwênyïï"
+      "autonym": "Booraa"
     },
     "additional_languages": [],
     "speakers": [
@@ -26829,14 +26841,14 @@
     "content_type": "oral_history",
     "primary_language": {
       "standards": {
-        "iso639_3": "tgs",
-        "glottocode": "nume1241",
-        "bcp47": "tgs"
+        "iso639_3": "nus",
+        "glottocode": "nuer1246",
+        "bcp47": "nus"
       },
       "speaker_claim": null,
       "wikitongues_classification": "Nur",
       "wikitongues_lineage": null,
-      "autonym": "Tarasag / Nume"
+      "autonym": "Thok Nath"
     },
     "additional_languages": [],
     "speakers": [
@@ -28144,14 +28156,14 @@
     "content_type": "oral_history",
     "primary_language": {
       "standards": {
-        "iso639_3": "emk",
-        "glottocode": "east2426",
-        "bcp47": "emk"
+        "iso639_3": "mzj",
+        "glottocode": "many1261",
+        "bcp47": "mzj"
       },
       "speaker_claim": null,
       "wikitongues_classification": "Mandingo",
       "wikitongues_lineage": null,
-      "autonym": "Mandi'nka / Maninka"
+      "autonym": "Maninyakan"
     },
     "additional_languages": [],
     "speakers": [
@@ -32572,14 +32584,14 @@
     "additional_languages": [
       {
         "standards": {
-          "iso639_3": "ell",
-          "glottocode": "mode1248",
-          "bcp47": "el"
+          "iso639_3": "pnt",
+          "glottocode": "pont1253",
+          "bcp47": "pnt"
         },
         "speaker_claim": null,
         "wikitongues_classification": "Pontic",
         "wikitongues_lineage": null,
-        "autonym": "Modern Greek"
+        "autonym": "ποντιακά"
       }
     ],
     "speakers": [
@@ -46098,7 +46110,7 @@
     "primary_language": {
       "standards": {
         "iso639_3": "sco",
-        "glottocode": "scot1243",
+        "glottocode": "shet1241",
         "bcp47": "sco"
       },
       "speaker_claim": null,
