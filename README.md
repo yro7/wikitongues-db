@@ -18,10 +18,10 @@ Explore the DB in [Panglotive](https://panglotive.com/en/blog/wikitongues/)'s bl
 However, existing metadata across YouTube and Commons is heterogeneous, with free-text descriptions, unstructured notes, and no unified linguistic index.
 
 **`wikitongues-db`** bridges this gap by providing:
-1. **A curated, deterministic dataset**: 862 normalized records across 460+ languages with structured speaker roles, geographic provenance, licensing, and transcript status.
+1. **A curated, deterministic dataset**: 913 normalized records covering 490 individual ISO languages, including additional recorded languages, with structured speaker roles, geographic provenance, licensing, and transcript status.
 2. **Tri-ontological classification**: every language carries its **SIL ISO 639-3** code, its **Glottolog** node (language *or dialect*) and its **BCP 47** tag, each recorded independently according to its own authority's logic and resolved at load time against the bundled reference tables (see [CLASSIFICATION_RULES.md](CLASSIFICATION_RULES.md)). A record that does not resolve does not load.
 3. **Multi-faceted resolution**: Instant matching by ISO code, BCP 47 tag, Glottocode (a language node also matches its dialect nodes), ISO / Glottolog names, Wikitongues' own label (`Sorani`, `Gascon`, `Biscayan`), multilingual common name (e.g. `russe`, `espagnol`), or native script autonym (`Qhichwa`, `Asụsụ Igbo`, `Русский`).
-4. **Rich content types**: Covers oral histories (81%), spontaneous conversations (13%), sign languages (2.5%), readings/songs (1.5%), and fellowship documentaries.
+4. **Rich content types**: Covers oral histories (87.8%), spontaneous conversations (4.3%), sign languages (2.5%), readings/songs (1.6%), language lessons, channel updates, and fellowship documentaries.
 5. **Zero-dependency TypeScript client**: Embedded in-memory database with $O(1)$ inverted indices, fluent query builder, and full-text search engine.
 
 ---
@@ -87,17 +87,18 @@ lang.iso639_3; lang.glottocode; lang.bcp47; lang.name; // short accessors
 
 | Metric | Value |
 | :--- | :--- |
-| **Total Curated Videos** | `862` |
-| **Unique Primary ISO 639-3 Languages** | `466` |
-| **Unique Primary Glottolog Nodes** | `485` (`72` dialect-level) |
-| **Unique BCP 47 Language Tags** | `501` |
-| **Fully Classified (ISO + Glottolog + BCP 47)** | `862 / 862` (100%, enforced at load time) |
-| **Native Script Autonyms** | `862 / 862` (100.0%) |
-| **Wikitongues Lineage Labels** | `120` |
-| **Identified Recorders** | `491 / 862` (57.0%) |
-| **Embedded Transcripts / Translations** | `56` |
-| **Total Archival Duration** | `53h 52m 42s` (`193,962` seconds) |
-| **Videos with Subtitles / Captions** | `283` |
+| **Total Curated Videos** | `913` |
+| **Unique Primary ISO 639-3 Languages** | `470` |
+| **Unique ISO Languages, Including Additional Languages** | `490` |
+| **Unique Primary Glottolog Nodes** | `495` (`52` dialect nodes across `83` recordings) |
+| **Unique BCP 47 Language Tags** | `526` |
+| **Fully Classified Language Entries (ISO + Glottolog + BCP 47)** | `1,095 / 1,095` (100%, enforced at load time) |
+| **Primary Autonym Fields Populated** | `913 / 913` |
+| **Primary Wikitongues Lineage Labels** | `89` |
+| **Identified Recorders** | `504 / 913` (55.2%) |
+| **Recordings with Embedded Transcripts / Translations** | `57` |
+| **Total Archival Duration** | `63h 10m 11s` (`227,411` seconds) |
+| **Videos with Subtitles / Captions** | `284` |
 | **Runtime Dependencies** | `0` |
 
 ---
@@ -121,7 +122,7 @@ pnpm add wikitongues-db
 ```typescript
 import { WikitonguesDB } from 'wikitongues-db';
 
-// Hydrates and indexes 862 curated recordings instantly (throws HydrationError on an invalid record)
+// Hydrates and indexes 913 curated recordings (throws HydrationError on an invalid record)
 const db = new WikitonguesDB();
 
 // 1. Smart Language Search (ISO 639-3, BCP 47, Glottolog, ISO / Glottolog / Wikitongues names, aliases, autonyms)
@@ -246,6 +247,6 @@ The test suite fails if the committed file is out of date.
 
 ## License & Attribution
 
-All video contents and oral histories are recorded and owned by [Wikitongues](https://wikitongues.org/) and their respective speakers under Creative Commons licenses (primarily CC-BY-NC 4.0 / CC-BY 4.0).
+Video recordings have mixed reuse declarations, including Creative Commons, public domain, and all-rights-reserved labels. The per-video `license` field preserves these distinctions; `CC_BY` denotes an Attribution declaration whose version was not established. Source declarations that conflict remain documented in the [curation record](reports/dataset-corrections-2026-10-25.md).
 
 This metadata repository and codebase are licensed under the MIT License.
