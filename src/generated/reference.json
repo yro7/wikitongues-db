@@ -2845,6 +2845,12 @@
    "type": "L",
    "invertedName": "Venetian"
   },
+  "vel": {
+   "name": "Veluws",
+   "scope": "I",
+   "type": "L",
+   "invertedName": "Veluws"
+  },
   "vep": {
    "name": "Veps",
    "scope": "I",
@@ -3282,6 +3288,15 @@
    "longitude": -6.02227,
    "familyId": "indo1319"
   },
+  "astu1246": {
+   "name": "Asturian",
+   "level": "dialect",
+   "macroarea": "Eurasia",
+   "latitude": 42.4181,
+   "longitude": -6.02227,
+   "familyId": "indo1319",
+   "parentLanguageId": "astu1245"
+  },
   "atha1245": {
    "name": "Athabaskan-Eyak-Tlingit",
    "level": "family",
@@ -3540,6 +3555,15 @@
    "longitude": 84.817115,
    "familyId": "indo1319"
   },
+  "bija1244": {
+   "name": "Northeastern Kannada",
+   "level": "dialect",
+   "macroarea": "Eurasia",
+   "latitude": 13.5878,
+   "longitude": 76.1198,
+   "familyId": "drav1251",
+   "parentLanguageId": "nucl1305"
+  },
   "bild1234": {
    "name": "Bildts",
    "level": "dialect",
@@ -3782,6 +3806,15 @@
    "latitude": -20.5899,
    "longitude": -58.2005,
    "familyId": "zamu1243"
+  },
+  "chao1239": {
+   "name": "Chaoshan",
+   "level": "dialect",
+   "macroarea": "Eurasia",
+   "latitude": 24.5,
+   "longitude": 118.17,
+   "familyId": "sino1245",
+   "parentLanguageId": "minn1241"
   },
   "chav1241": {
    "name": "Chavacano",
@@ -4452,6 +4485,23 @@
    "longitude": -0.72757,
    "familyId": "atla1278"
   },
+  "gott1234": {
+   "name": "Gottscheerisch",
+   "level": "dialect",
+   "macroarea": "Eurasia",
+   "latitude": 45.64,
+   "longitude": 14.86,
+   "familyId": "indo1319",
+   "parentLanguageId": "bava1246"
+  },
+  "gron1242": {
+   "name": "Gronings",
+   "level": "language",
+   "macroarea": "Eurasia",
+   "latitude": 53.2842,
+   "longitude": 6.698,
+   "familyId": "indo1319"
+  },
   "guad1242": {
    "name": "Guadeloupe-Martinique Creole French",
    "level": "language",
@@ -4467,6 +4517,15 @@
    "latitude": 2.55849,
    "longitude": -76.582,
    "familyId": "barb1265"
+  },
+  "guiy1236": {
+   "name": "Guiyang Mandarin",
+   "level": "dialect",
+   "macroarea": "Eurasia",
+   "latitude": 40.0209,
+   "longitude": 116.228,
+   "familyId": "sino1245",
+   "parentLanguageId": "mand1415"
   },
   "guja1252": {
    "name": "Gujarati",
@@ -4621,6 +4680,15 @@
    "latitude": 22.160631,
    "longitude": 113.555225,
    "familyId": "sign1238"
+  },
+  "huab1238": {
+   "name": "Central Plain Guanhua",
+   "level": "dialect",
+   "macroarea": "Eurasia",
+   "latitude": 40.0209,
+   "longitude": 116.228,
+   "familyId": "sino1245",
+   "parentLanguageId": "mand1415"
   },
   "huas1242": {
    "name": "Huastec",
@@ -4804,6 +4872,15 @@
    "familyId": "indo1319",
    "parentLanguageId": "stan1290"
   },
+  "jewi1241": {
+   "name": "Jewish Malayalam",
+   "level": "dialect",
+   "macroarea": "Eurasia",
+   "latitude": 9.59208,
+   "longitude": 76.7651,
+   "familyId": "drav1251",
+   "parentLanguageId": "mala1464"
+  },
   "jude1256": {
    "name": "Judeo-Tat",
    "level": "language",
@@ -4909,6 +4986,15 @@
    "latitude": 46.566667,
    "longitude": 45.316667,
    "familyId": "mong1349"
+  },
+  "kalm1244": {
+   "name": "Kalmyk",
+   "level": "dialect",
+   "macroarea": "Eurasia",
+   "latitude": 46.566667,
+   "longitude": 45.316667,
+   "familyId": "mong1349",
+   "parentLanguageId": "kalm1243"
   },
   "kamb1297": {
    "name": "Kamba (Kenya)",
@@ -5153,6 +5239,15 @@
    "longitude": 16.58,
    "familyId": "atla1278"
   },
+  "kuda1250": {
+   "name": "Kudar",
+   "level": "dialect",
+   "macroarea": "Eurasia",
+   "latitude": 42.98,
+   "longitude": 44.61,
+   "familyId": "indo1319",
+   "parentLanguageId": "iron1242"
+  },
   "kuma1273": {
    "name": "Kumaoni",
    "level": "language",
@@ -5160,6 +5255,15 @@
    "latitude": 29.5622,
    "longitude": 80.0171,
    "familyId": "indo1319"
+  },
+  "kund1259": {
+   "name": "Kundapura Kannada",
+   "level": "dialect",
+   "macroarea": "Eurasia",
+   "latitude": 13.5878,
+   "longitude": 76.1198,
+   "familyId": "drav1251",
+   "parentLanguageId": "nucl1305"
   },
   "kupa1239": {
    "name": "Kupang Malay",
@@ -5295,6 +5399,15 @@
    "latitude": -13.739697,
    "longitude": 167.420676,
    "familyId": "aust1307"
+  },
+  "leon1250": {
+   "name": "Leonese",
+   "level": "dialect",
+   "macroarea": "Eurasia",
+   "latitude": 42.4181,
+   "longitude": -6.02227,
+   "familyId": "indo1319",
+   "parentLanguageId": "astu1245"
   },
   "libe1240": {
    "name": "Kru Pidgin English",
@@ -6206,6 +6319,15 @@
    "longitude": 114.292,
    "familyId": "aust1307"
   },
+  "ostp1235": {
+   "name": "Ostpommersch",
+   "level": "dialect",
+   "macroarea": "Eurasia",
+   "latitude": 53.115373,
+   "longitude": 12.391439,
+   "familyId": "indo1319",
+   "parentLanguageId": "nort2627"
+  },
   "otom1299": {
    "name": "Otomanguean",
    "level": "family",
@@ -6527,6 +6649,15 @@
    "longitude": 50,
    "familyId": "indo1319"
   },
+  "russ1271": {
+   "name": "Russian Sign Language",
+   "level": "dialect",
+   "macroarea": "Eurasia",
+   "latitude": 56,
+   "longitude": 44,
+   "familyId": "sign1238",
+   "parentLanguageId": "russ1255"
+  },
   "rusy1239": {
    "name": "Rusyn",
    "level": "language",
@@ -6728,6 +6859,15 @@
    "latitude": -7.17105,
    "longitude": -74.8219,
    "familyId": "pano1259"
+  },
+  "ship1255": {
+   "name": "Shipibo",
+   "level": "dialect",
+   "macroarea": "South America",
+   "latitude": -7.17105,
+   "longitude": -74.8219,
+   "familyId": "pano1259",
+   "parentLanguageId": "ship1254"
   },
   "shon1251": {
    "name": "Shona",
@@ -7412,6 +7552,15 @@
    "longitude": 94.36667,
    "familyId": "turk1311"
   },
+  "twen1241": {
+   "name": "Twents",
+   "level": "dialect",
+   "macroarea": "Eurasia",
+   "latitude": 52.2926,
+   "longitude": 6.77085,
+   "familyId": "indo1319",
+   "parentLanguageId": "west2356"
+  },
   "twii1234": {
    "name": "Twi",
    "level": "dialect",
@@ -7481,6 +7630,15 @@
    "longitude": 67,
    "familyId": "indo1319"
   },
+  "urmi1250": {
+   "name": "Urmi",
+   "level": "dialect",
+   "macroarea": "Eurasia",
+   "latitude": 36.75,
+   "longitude": 43,
+   "familyId": "afro1255",
+   "parentLanguageId": "assy1241"
+  },
   "utoa1244": {
    "name": "Uto-Aztecan",
    "level": "family",
@@ -7495,6 +7653,15 @@
    "latitude": 7.05085,
    "longitude": -11.3262,
    "familyId": "mand1469"
+  },
+  "velu1238": {
+   "name": "Veluws",
+   "level": "dialect",
+   "macroarea": "Eurasia",
+   "latitude": 52.2702,
+   "longitude": 5.94408,
+   "familyId": "indo1319",
+   "parentLanguageId": "west2356"
   },
   "vene1258": {
    "name": "Venetian",
@@ -7585,6 +7752,14 @@
    "longitude": 5.86091,
    "familyId": "indo1319"
   },
+  "west2356": {
+   "name": "Westphalic",
+   "level": "language",
+   "macroarea": "Eurasia",
+   "latitude": 51.459,
+   "longitude": 7.499,
+   "familyId": "indo1319"
+  },
   "west2369": {
    "name": "Western Farsi",
    "level": "language",
@@ -7632,6 +7807,15 @@
    "latitude": 49.91617,
    "longitude": 19.15195,
    "familyId": "indo1319"
+  },
+  "xian1255": {
+   "name": "Hong Kong",
+   "level": "dialect",
+   "macroarea": "Eurasia",
+   "latitude": 22.422645,
+   "longitude": 114.098396,
+   "familyId": "sino1245",
+   "parentLanguageId": "yuec1235"
   },
   "yaak1241": {
    "name": "Yaaku",
@@ -9277,6 +9461,9 @@
    },
    "vec": {
     "description": "Venetian"
+   },
+   "vel": {
+    "description": "Veluws"
    },
    "vep": {
     "description": "Veps"
