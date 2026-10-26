@@ -3603,7 +3603,7 @@
       },
       "speaker_claim": null,
       "wikitongues_classification": "Yiddish",
-      "wikitongues_lineage": "Yiddish songs with Russian explanations",
+      "wikitongues_lineage": null,
       "autonym": "ייִדיש"
     },
     "additional_languages": [
@@ -6864,7 +6864,7 @@
       },
       "speaker_claim": null,
       "wikitongues_classification": "Materano",
-      "wikitongues_lineage": "Romance languages in Italy",
+      "wikitongues_lineage": "Romance",
       "autonym": "Materàne"
     },
     "additional_languages": [
@@ -7399,7 +7399,7 @@
       },
       "speaker_claim": null,
       "wikitongues_classification": "Judeo-Malayalam",
-      "wikitongues_lineage": "Listen to the language of Cochin Jews",
+      "wikitongues_lineage": null,
       "autonym": "യഹൂദ മലയാളം"
     },
     "additional_languages": [],
@@ -7698,7 +7698,7 @@
       },
       "speaker_claim": null,
       "wikitongues_classification": "Nama",
-      "wikitongues_lineage": "Beautiful click consonants in Namibia's Khoekhoe",
+      "wikitongues_lineage": null,
       "autonym": "Khoekhoegowab"
     },
     "additional_languages": [],
@@ -8078,7 +8078,7 @@
       },
       "speaker_claim": null,
       "wikitongues_classification": "Hue Vietnamese",
-      "wikitongues_lineage": "Vietnamese language conversation",
+      "wikitongues_lineage": null,
       "autonym": "Tiếng Huế"
     },
     "additional_languages": [],
@@ -8157,7 +8157,7 @@
       },
       "speaker_claim": null,
       "wikitongues_classification": "Cauchois",
-      "wikitongues_lineage": "Norman, a Romance language of Britain and France",
+      "wikitongues_lineage": "Norman Romance",
       "autonym": "Caucheis"
     },
     "additional_languages": [],
@@ -8451,7 +8451,7 @@
       },
       "speaker_claim": null,
       "wikitongues_classification": "Brazilian Sign Language",
-      "wikitongues_lineage": "Sign language in Brazil",
+      "wikitongues_lineage": null,
       "autonym": "Língua Brasileira de Sinais (Libras)"
     },
     "additional_languages": [],
@@ -8522,7 +8522,7 @@
       },
       "speaker_claim": null,
       "wikitongues_classification": "Ila",
-      "wikitongues_lineage": "Poetry in Zambia’s Ila",
+      "wikitongues_lineage": null,
       "autonym": "Chiila"
     },
     "additional_languages": [],
@@ -8592,7 +8592,7 @@
       },
       "speaker_claim": null,
       "wikitongues_classification": "Sakha (Yakut)",
-      "wikitongues_lineage": "Polyglot learner of Sakha, a Turkic",
+      "wikitongues_lineage": "Turkic",
       "autonym": "Саха тыла"
     },
     "additional_languages": [],
@@ -8807,7 +8807,7 @@
       },
       "speaker_claim": null,
       "wikitongues_classification": "Cantonese",
-      "wikitongues_lineage": "Guangxi Cantonese language conversation",
+      "wikitongues_lineage": null,
       "autonym": "廣西白話"
     },
     "additional_languages": [],
@@ -8963,7 +8963,7 @@
       },
       "speaker_claim": null,
       "wikitongues_classification": "Indonesian",
-      "wikitongues_lineage": "Bahasa Indonesia, an Austronesian",
+      "wikitongues_lineage": "Austronesian",
       "autonym": "Bahasa Indonesia"
     },
     "additional_languages": [],
@@ -9097,7 +9097,7 @@
       },
       "speaker_claim": null,
       "wikitongues_classification": "Pannonian Rusyn",
-      "wikitongues_lineage": "Rusyn, a Slavic",
+      "wikitongues_lineage": "Slavic",
       "autonym": "Руски язик"
     },
     "additional_languages": [],
@@ -9166,7 +9166,7 @@
       },
       "speaker_claim": null,
       "wikitongues_classification": "Kurux",
-      "wikitongues_lineage": "Kurux, an Indigenous language of India",
+      "wikitongues_lineage": null,
       "autonym": "कुड़ुख़"
     },
     "additional_languages": [],
@@ -9311,7 +9311,7 @@
       },
       "speaker_claim": null,
       "wikitongues_classification": "Esperanto",
-      "wikitongues_lineage": "Native Esperanto speaker",
+      "wikitongues_lineage": null,
       "autonym": "Esperanto"
     },
     "additional_languages": [],
@@ -9392,7 +9392,7 @@
       },
       "speaker_claim": null,
       "wikitongues_classification": "Southern Zazaki",
-      "wikitongues_lineage": "Zazaki, an Iranian language from Turkey",
+      "wikitongues_lineage": "Iranian",
       "autonym": "Zazaki / Kirmanckî"
     },
     "additional_languages": [],
@@ -9476,7 +9476,7 @@
       },
       "speaker_claim": null,
       "wikitongues_classification": "Maasai",
-      "wikitongues_lineage": "East African",
+      "wikitongues_lineage": null,
       "autonym": "ɔl-Maa"
     },
     "additional_languages": [],
@@ -9547,7 +9547,7 @@
       },
       "speaker_claim": null,
       "wikitongues_classification": "Bhojpuri",
-      "wikitongues_lineage": "Languages of India Indo-Aryan",
+      "wikitongues_lineage": "Indo-Aryan",
       "autonym": "भोजपुरी"
     },
     "additional_languages": [],
@@ -9616,7 +9616,7 @@
       },
       "speaker_claim": null,
       "wikitongues_classification": "Chichewa (Nyanja)",
-      "wikitongues_lineage": "Bantu Folk songs",
+      "wikitongues_lineage": "Bantu",
       "autonym": "ChiCheŵa"
     },
     "additional_languages": [],
@@ -9757,7 +9757,7 @@
       },
       "speaker_claim": null,
       "wikitongues_classification": "Bassa",
-      "wikitongues_lineage": "West African",
+      "wikitongues_lineage": null,
       "autonym": "Ɓǎsɔ́ɔ̀-wùɖù"
     },
     "additional_languages": [],
@@ -9828,7 +9828,7 @@
       },
       "speaker_claim": null,
       "wikitongues_classification": "Nyungar",
-      "wikitongues_lineage": "Aboriginal Australians and Torres Strait Islanders",
+      "wikitongues_lineage": null,
       "autonym": "Noongar boodjar"
     },
     "additional_languages": [],
@@ -9966,7 +9966,7 @@
       },
       "speaker_claim": null,
       "wikitongues_classification": "Twi",
-      "wikitongues_lineage": "Ghanaian",
+      "wikitongues_lineage": null,
       "autonym": "Twi"
     },
     "additional_languages": [
@@ -10377,7 +10377,7 @@
       },
       "speaker_claim": null,
       "wikitongues_classification": "Gunggay",
-      "wikitongues_lineage": "Aboriginal Australians and Torres Strait Islanders",
+      "wikitongues_lineage": null,
       "autonym": "Gunggay"
     },
     "additional_languages": [],
@@ -10581,7 +10581,7 @@
       },
       "speaker_claim": null,
       "wikitongues_classification": "Kalkutungu",
-      "wikitongues_lineage": "Aboriginal Australians and Torres Strait Islanders",
+      "wikitongues_lineage": null,
       "autonym": "Kalkatungu"
     },
     "additional_languages": [
@@ -11175,7 +11175,7 @@
       },
       "speaker_claim": null,
       "wikitongues_classification": "Kihunde",
-      "wikitongues_lineage": "Central African",
+      "wikitongues_lineage": null,
       "autonym": "Kihunde"
     },
     "additional_languages": [],
@@ -11408,7 +11408,7 @@
       },
       "speaker_claim": null,
       "wikitongues_classification": "Siwi",
-      "wikitongues_lineage": "Egyptian",
+      "wikitongues_lineage": null,
       "autonym": "Jlan Siwa (Siwi)"
     },
     "additional_languages": [
@@ -11488,7 +11488,7 @@
       },
       "speaker_claim": null,
       "wikitongues_classification": "Yumplatok",
-      "wikitongues_lineage": "Aboriginal Australians and Torres Strait Islanders",
+      "wikitongues_lineage": null,
       "autonym": "Yumplatok"
     },
     "additional_languages": [
@@ -11568,7 +11568,7 @@
       },
       "speaker_claim": null,
       "wikitongues_classification": "Rohingya",
-      "wikitongues_lineage": "South Asian",
+      "wikitongues_lineage": null,
       "autonym": "Ruáingga"
     },
     "additional_languages": [],
@@ -12008,7 +12008,7 @@
       },
       "speaker_claim": null,
       "wikitongues_classification": "Murrinhpatha",
-      "wikitongues_lineage": "Aboriginal Australians and Torres Strait Islanders",
+      "wikitongues_lineage": null,
       "autonym": "Murrinhpatha"
     },
     "additional_languages": [],
@@ -12309,7 +12309,7 @@
       },
       "speaker_claim": null,
       "wikitongues_classification": "Yugambeh",
-      "wikitongues_lineage": "Aboriginal Australians and Torres Strait Islanders",
+      "wikitongues_lineage": null,
       "autonym": "Yugambeh"
     },
     "additional_languages": [],
@@ -12378,7 +12378,7 @@
       },
       "speaker_claim": null,
       "wikitongues_classification": "Wakhi",
-      "wikitongues_lineage": "Central Asian",
+      "wikitongues_lineage": null,
       "autonym": "خیک زیک / Xik zik"
     },
     "additional_languages": [],
@@ -12616,7 +12616,7 @@
       },
       "speaker_claim": null,
       "wikitongues_classification": "Yankunytjatjara",
-      "wikitongues_lineage": "Aboriginal Australians and Torres Strait Islanders",
+      "wikitongues_lineage": null,
       "autonym": "Yankunytjatjara"
     },
     "additional_languages": [],
@@ -12684,7 +12684,7 @@
       },
       "speaker_claim": null,
       "wikitongues_classification": "Russian",
-      "wikitongues_lineage": "Slavic русский язык",
+      "wikitongues_lineage": "Slavic",
       "autonym": "Русский язык"
     },
     "additional_languages": [],
@@ -12835,7 +12835,7 @@
       },
       "speaker_claim": null,
       "wikitongues_classification": "Haitian Creole",
-      "wikitongues_lineage": "Haitian Flag Day",
+      "wikitongues_lineage": null,
       "autonym": "Kreyòl ayisyen"
     },
     "additional_languages": [],
@@ -13416,7 +13416,7 @@
       },
       "speaker_claim": null,
       "wikitongues_classification": "Tuvan",
-      "wikitongues_lineage": "Siberian",
+      "wikitongues_lineage": null,
       "autonym": "Тыва дыл"
     },
     "additional_languages": [],
@@ -17743,8 +17743,8 @@
         "bcp47": "ktz"
       },
       "speaker_claim": null,
-      "wikitongues_classification": "Ju",
-      "wikitongues_lineage": "’hoan",
+      "wikitongues_classification": "Ju|’hoan",
+      "wikitongues_lineage": null,
       "autonym": "Juǀʼhoansi"
     },
     "additional_languages": [],
@@ -25615,7 +25615,7 @@
           "bcp47": "dyu"
         },
         "speaker_claim": null,
-        "wikitongues_classification": "Dyula",
+        "wikitongues_classification": "Dioula",
         "wikitongues_lineage": null,
         "autonym": "Dyula"
       }
@@ -33486,7 +33486,7 @@
       },
       "speaker_claim": null,
       "wikitongues_classification": "Palauan",
-      "wikitongues_lineage": "Pacific Islander",
+      "wikitongues_lineage": null,
       "autonym": "tekoi er a Belau"
     },
     "additional_languages": [],
@@ -38215,7 +38215,7 @@
           "bcp47": "mey"
         },
         "speaker_claim": null,
-        "wikitongues_classification": "Hassaniyya",
+        "wikitongues_classification": "Hassaniya Arabic",
         "wikitongues_lineage": null,
         "autonym": "الحسانية"
       }
@@ -43147,7 +43147,7 @@
       },
       "speaker_claim": null,
       "wikitongues_classification": "Kadavu Fijian",
-      "wikitongues_lineage": "Pacific Islander",
+      "wikitongues_lineage": null,
       "autonym": "Na Vosa Vakaviti"
     },
     "additional_languages": [],
@@ -45101,7 +45101,7 @@
       },
       "speaker_claim": null,
       "wikitongues_classification": "Bislama",
-      "wikitongues_lineage": "Pacific Islander",
+      "wikitongues_lineage": null,
       "autonym": "Bislama"
     },
     "additional_languages": [],
@@ -45620,7 +45620,7 @@
       },
       "speaker_claim": null,
       "wikitongues_classification": "Fijian",
-      "wikitongues_lineage": "Pacific Islander",
+      "wikitongues_lineage": null,
       "autonym": "Na Vosa Vakaviti"
     },
     "additional_languages": [],
@@ -47363,7 +47363,7 @@
       },
       "speaker_claim": null,
       "wikitongues_classification": "Neverver",
-      "wikitongues_lineage": "Pacific Islander",
+      "wikitongues_lineage": null,
       "autonym": "Neverver"
     },
     "additional_languages": [
@@ -48942,7 +48942,7 @@
       },
       "speaker_claim": null,
       "wikitongues_classification": "Basque",
-      "wikitongues_lineage": "Basque people",
+      "wikitongues_lineage": null,
       "autonym": "Euskara"
     },
     "additional_languages": [],
