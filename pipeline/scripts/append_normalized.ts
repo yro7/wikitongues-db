@@ -27,6 +27,7 @@ import {
   IanaRegistry,
 } from '../../shared/reference_parsers';
 import { VideoData, LanguageData, Iso639_3Entry } from '../../src/types';
+import { ReferenceHydrator } from '../../src/hydrator';
 
 const ROOT_DIR = path.resolve(__dirname, '../..');
 const JSON_PATH = path.join(ROOT_DIR, 'data/processed/wikitongues_normalized.json');
@@ -36,6 +37,7 @@ interface ValidationContext {
   iso: Map<string, Iso639_3Entry>;
   glottolog: Map<string, GlottologRow>;
   iana: IanaRegistry;
+  hydrator: ReferenceHydrator;
   existingIds: Set<string>;
 }
 
@@ -48,7 +50,18 @@ function initValidationContext(): ValidationContext {
   const existingRecords: VideoData[] = JSON.parse(existingRaw);
   const existingIds = new Set<string>(existingRecords.map((r) => r.id));
 
-  return { iso, glottolog, iana, existingIds };
+  const hydrator = new ReferenceHydrator({
+    iso639_3: Object.fromEntries(iso),
+    glottolog: Object.fromEntries(glottolog),
+    iana: {
+      fileDate: iana.fileDate,
+      language: Object.fromEntries(iana.language),
+      script: Object.fromEntries(iana.script),
+      region: Object.fromEntries(iana.region),
+      variant: Object.fromEntries(iana.variant),
+    },
+  });
+  return { iso, glottolog, iana, hydrator, existingIds };
 }
 
 function validateLanguage(
@@ -57,7 +70,7 @@ function validateLanguage(
   role: 'primary' | 'additional',
   ctx: ValidationContext
 ): void {
-  const { iso, glottolog, iana } = ctx;
+  const { iso, glottolog } = ctx;
   const std = lang.standards;
 
   if (!std) {
@@ -97,9 +110,9 @@ function validateLanguage(
   // Hierarchy cross-check
   const glottoIso = glottologIsoCode(glottoRow, glottolog);
   if (glottoIso && glottoIso !== isoCode) {
-    // Check if documented exception
-    const allowedDivergences = new Set(['jpr', 'twd', 'gos']);
-    if (!allowedDivergences.has(isoCode)) {
+    // Judeo-Shirazi is classified under Southwestern Fars by Glottolog and
+    // Judeo-Persian by ISO. This specific correspondence is the sole exception.
+    if (!(isoCode === 'jpr' && glottoCode === 'jude1270' && glottoIso === 'fay')) {
       throw new Error(
         `[${recordId}] Ontology mismatch: Glottocode '${glottoCode}' belongs to ISO '${glottoIso}', but record declared ISO '${isoCode}'.`
       );
@@ -112,24 +125,7 @@ function validateLanguage(
     throw new Error(`[${recordId}] ${role}_language missing bcp47 tag.`);
   }
 
-  const subtags = bcp47.split('-');
-  const primarySubtag = subtags[0].toLowerCase();
-
-  // Part 1 check
-  if (isoEntry.part1 && primarySubtag !== isoEntry.part1.toLowerCase()) {
-    throw new Error(
-      `[${recordId}] BCP-47 primary subtag must be '${isoEntry.part1}' (ISO 639-1), but found '${primarySubtag}' (§4.3.1).`
-    );
-  } else if (!isoEntry.part1 && primarySubtag !== isoCode) {
-    throw new Error(
-      `[${recordId}] BCP-47 primary subtag must be '${isoCode}' (ISO 639-3), but found '${primarySubtag}' (§4.3.1).`
-    );
-  }
-
-  // Check subtag registration in IANA
-  if (!iana.language.has(primarySubtag)) {
-    throw new Error(`[${recordId}] BCP-47 primary subtag '${primarySubtag}' is not registered in IANA.`);
-  }
+  ctx.hydrator.resolveBcp47(bcp47, { ...isoEntry, code: isoCode, scope: 'I' }, recordId);
 
   // Labels check
   if (!lang.wikitongues_classification || !lang.wikitongues_classification.trim()) {

@@ -30,13 +30,7 @@ describe('Dataset Integrity & Strict Linguistic Validation', () => {
 
   const EXPECTED_RECORDS = 913;
 
-  /** Documented divergences between the SIL and Glottolog ontologies (kept from v0.1). */
-  const GLOTTO_ONTOLOGY_EXCEPTIONS = new Set([
-    '7cMIidnH7xY', // jude1270: Glottolog classifies Judeo-Shirazi under Southwestern Fars (fay), dataset/SIL uses Judeo-Persian (jpr)
-    'pAUaSmVQ1Sg', // nort2627: Glottolog classifies Twents under Eastern Low German (nds), dataset/SIL uses Twents (twd)
-    '9S8lDVmQSCQ', // nort2627: Glottolog classifies Gronings under Eastern Low German (nds), dataset/SIL uses Gronings (gos)
-  ]);
-
+  /** Generic qualifiers alone do not attest a particular dialect or region. */
   const GLOTTO_GENERIC_TOKENS = new Set(['standard', 'nuclear', 'proper', 'modern', 'classical']);
 
   let iso: Map<string, Iso639_3Entry>;
@@ -187,8 +181,11 @@ describe('Dataset Integrity & Strict Linguistic Validation', () => {
   it('should cross-check ISO 639-3 with the Glottolog hierarchy (with documented ontology divergences)', () => {
     const mismatches: Array<{ id: string; role: Role; iso: string; glottocode: string; expectedIso: string }> = [];
     eachLanguage((lang, item, role) => {
-      if (GLOTTO_ONTOLOGY_EXCEPTIONS.has(item.id)) return;
       const expected = glottoIso(lang.standards.glottocode);
+      // Keep the exact Judeo-Shirazi/Judeo-Persian correspondence; unrelated
+      // nodes and additional-language blocks must still be checked.
+      if (item.id === '7cMIidnH7xY' && lang.standards.iso639_3 === 'jpr' &&
+          lang.standards.glottocode === 'jude1270' && expected === 'fay') return;
       if (expected && expected !== lang.standards.iso639_3) {
         mismatches.push({ id: item.id, role, iso: lang.standards.iso639_3, glottocode: lang.standards.glottocode, expectedIso: expected });
       }
@@ -202,6 +199,12 @@ describe('Dataset Integrity & Strict Linguistic Validation', () => {
     ['fohr1234', ['fering', 'ferring']],
     ['nica1249', ['nissart', 'nicard']],
     ['bant1285', ['bantenese']],
+    ['guiy1236', ['guiyangese']],
+    ['gott1234', ['gottscheerish']],
+    ['bija1244', ['bijapur']],
+    ['kund1259', ['kundagannada']],
+    ['jewi1241', ['judeo malayalam']],
+    ['huab1238', ['central plains mandarin']],
   ]);
 
   it('should only assign a dialect node when the variety is named by Wikitongues (§4.2 Attested-Specificity)', () => {
@@ -220,7 +223,7 @@ describe('Dataset Integrity & Strict Linguistic Validation', () => {
       const nameTokens = tokens(row.name).filter((t) => !GLOTTO_GENERIC_TOKENS.has(t));
       const aliasTokens = DIALECT_NAME_ALIASES.get(row.code) ?? [];
       const matchesName = nameTokens.length > 0 && nameTokens.every((t) => evidence.has(t));
-      const matchesAlias = aliasTokens.length > 0 && aliasTokens.some((t) => evidence.has(t));
+      const matchesAlias = aliasTokens.some((alias) => tokens(alias).every((token) => evidence.has(token)));
       if (!matchesName && !matchesAlias) {
         unattested.push({ id: item.id, role, glottocode: row.code, dialect: row.name, title: item.raw_metadata?.title ?? '' });
       }
@@ -293,7 +296,12 @@ describe('Dataset Integrity & Strict Linguistic Validation', () => {
       const entry = iso.get(lang.standards.iso639_3)!;
       const label = normalizeText(lang.wikitongues_classification);
       const bare = [entry.name, entry.invertedName ?? ''].map(normalizeText).filter(Boolean);
-      if (bare.some((n) => n === label || n.includes(label))) {
+      // §4.3.2 also permits the region named by the attested Glottolog variety,
+      // even when the editorial label is broad (e.g. Portuguese / Brazilian Portuguese).
+      const nodeName = normalizeText(glottolog.get(lang.standards.glottocode)?.name ?? '')
+        .split(/\s+/).filter((word) => !GLOTTO_GENERIC_TOKENS.has(word)).join(' ');
+      const isBare = (name: string) => bare.some((n) => n === name || n.includes(name));
+      if (isBare(label) && isBare(nodeName)) {
         violations.push({ id: item.id, role, bcp47: lang.standards.bcp47, classification: lang.wikitongues_classification });
       }
     });
@@ -320,11 +328,11 @@ describe('Dataset Integrity & Strict Linguistic Validation', () => {
   it('should keep lineage free of pipes, sentinels and country names (§4.4)', () => {
     const violations: Array<{ id: string; lineage: string }> = [];
     const countries = new Set(dataset.map((d) => normalizeText(d.provenance?.country_name ?? '')).filter(Boolean));
-    for (const item of dataset) {
-      const l = item.primary_language.wikitongues_lineage;
-      if (!l) continue;
+    eachLanguage((lang, item) => {
+      const l = lang.wikitongues_lineage;
+      if (!l) return;
       if (l.includes('|') || /wikitongues/i.test(l) || countries.has(normalizeText(l))) violations.push({ id: item.id, lineage: l });
-    }
+    });
     expect(violations).toEqual([]);
   });
 
@@ -400,7 +408,7 @@ describe('Dataset Integrity & Strict Linguistic Validation', () => {
   // -------------------------------------------------------------------------
 
   it('should have well-formed schemas across all records', () => {
-    const validLicenses = new Set(['ALL_RIGHTS_RESERVED', 'CC_BY', 'CC-BY-4.0', 'CC-BY-NC-4.0', 'CC-BY-SA-4.0', 'PUBLIC_DOMAIN']);
+    const validLicenses = new Set(['ALL_RIGHTS_RESERVED', 'CC_BY', 'CC-BY-4.0', 'CC-BY-NC-4.0', 'CC-BY-SA-4.0', 'PUBLIC_DOMAIN', 'CONFLICTING_DECLARATIONS']);
     const validContentTypes = new Set([
       'oral_history',
       'conversation',
@@ -438,7 +446,7 @@ describe('Dataset Integrity & Strict Linguistic Validation', () => {
   });
 
   it('should verify transcription integrity with zero leaked boilerplate or URLs', () => {
-    const leakPattern = /(?:amara\.org|This video is licensed|Help us caption|Creative Commons Attribution)/i;
+    const leakPattern = /(?:amara\.org|This video is licensed|Help us caption|Creative Commons Attribution|More from Wikipedia|have not explicitly agreed to distribute this video|For inquiries on licensing this video)/i;
     for (const item of dataset) {
       if (item.transcription?.native_text) {
         expect(item.transcription.native_text).not.toMatch(leakPattern);
