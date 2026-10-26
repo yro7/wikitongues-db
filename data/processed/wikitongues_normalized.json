@@ -3627,10 +3627,10 @@
       }
     ],
     "provenance": {
-      "country_code": "UZ",
-      "country_name": "Uzbekistan",
+      "country_code": "US",
+      "country_name": "United States",
       "region": null,
-      "city": null,
+      "city": "Pittsburgh",
       "recorded_by": "Nicholas Biniaz-Harris",
       "recording_date": null
     },
@@ -3783,10 +3783,10 @@
       }
     ],
     "provenance": {
-      "country_code": "IM",
-      "country_name": "Isle of Man",
+      "country_code": "GB",
+      "country_name": "United Kingdom",
       "region": null,
-      "city": null,
+      "city": "Liverpool",
       "recorded_by": "Owen Williams",
       "recording_date": null
     },
@@ -4725,10 +4725,10 @@
       }
     ],
     "provenance": {
-      "country_code": "ZW",
-      "country_name": "Zimbabwe",
+      "country_code": "AM",
+      "country_name": "Armenia",
       "region": null,
-      "city": null,
+      "city": "Dilijan",
       "recorded_by": "Emilio Rosas Gutiérrez",
       "recording_date": null
     },
@@ -4963,10 +4963,10 @@
       }
     ],
     "provenance": {
-      "country_code": "AZ",
-      "country_name": "Azerbaijan",
+      "country_code": "US",
+      "country_name": "United States",
       "region": null,
-      "city": "Quba",
+      "city": null,
       "recorded_by": "Valeriya_Nakshub",
       "recording_date": null
     },
@@ -5454,10 +5454,10 @@
       }
     ],
     "provenance": {
-      "country_code": "NG",
-      "country_name": "Nigeria",
+      "country_code": "AM",
+      "country_name": "Armenia",
       "region": null,
-      "city": null,
+      "city": "Dilijan",
       "recorded_by": "Emilio Rosas Guitiérrez",
       "recording_date": null
     },
@@ -5608,10 +5608,10 @@
       }
     ],
     "provenance": {
-      "country_code": "GT",
-      "country_name": "Guatemala",
-      "region": "Alta Verapaz",
-      "city": null,
+      "country_code": "PE",
+      "country_name": "Peru",
+      "region": null,
+      "city": "Cusco",
       "recorded_by": "Daniel Bögre Udell",
       "recording_date": null
     },
@@ -5837,10 +5837,10 @@
       }
     ],
     "provenance": {
-      "country_code": "GE",
-      "country_name": "Georgia",
+      "country_code": "AM",
+      "country_name": "Armenia",
       "region": null,
-      "city": "Tbilisi",
+      "city": "Dilijan",
       "recorded_by": "Emilio Rosas Gutiérrez",
       "recording_date": null
     },
@@ -5913,10 +5913,10 @@
       }
     ],
     "provenance": {
-      "country_code": "CN",
-      "country_name": "China",
-      "region": "Zhejiang",
-      "city": "Hangzhou",
+      "country_code": "SE",
+      "country_name": "Sweden",
+      "region": null,
+      "city": null,
       "recorded_by": "Abderrahman Ait Ali",
       "recording_date": null
     },
@@ -5988,10 +5988,10 @@
       }
     ],
     "provenance": {
-      "country_code": "NG",
-      "country_name": "Nigeria",
+      "country_code": "AM",
+      "country_name": "Armenia",
       "region": null,
-      "city": null,
+      "city": "Dilijan",
       "recorded_by": "Emilio Rosas Guitiérrez",
       "recording_date": null
     },
@@ -6203,10 +6203,10 @@
       }
     ],
     "provenance": {
-      "country_code": "MT",
-      "country_name": "Malta",
+      "country_code": "AM",
+      "country_name": "Armenia",
       "region": null,
-      "city": null,
+      "city": "Dilijan",
       "recorded_by": "Emilio Rosas Gutiérrez",
       "recording_date": null
     },
@@ -6355,10 +6355,10 @@
       }
     ],
     "provenance": {
-      "country_code": "ER",
-      "country_name": "Eritrea",
+      "country_code": "KE",
+      "country_name": "Kenya",
       "region": null,
-      "city": null,
+      "city": "Nairobi",
       "recorded_by": "Avi Kumar",
       "recording_date": null
     },
@@ -6427,10 +6427,10 @@
       }
     ],
     "provenance": {
-      "country_code": "US",
-      "country_name": "United States",
+      "country_code": "FR",
+      "country_name": "France",
       "region": null,
-      "city": null,
+      "city": "Paris",
       "recorded_by": "Sara Yonatan Musnik",
       "recording_date": null
     },
@@ -6502,9 +6502,9 @@
       }
     ],
     "provenance": {
-      "country_code": "IN",
-      "country_name": "India",
-      "region": "Gujarat",
+      "country_code": "KE",
+      "country_name": "Kenya",
+      "region": null,
       "city": "Nairobi",
       "recorded_by": "Avi Kumar",
       "recording_date": null
@@ -6730,10 +6730,10 @@
       }
     ],
     "provenance": {
-      "country_code": "BD",
-      "country_name": "Bangladesh",
+      "country_code": "AM",
+      "country_name": "Armenia",
       "region": null,
-      "city": null,
+      "city": "Dilijan",
       "recorded_by": "Emilio Rosas Gutiérrez",
       "recording_date": null
     },
@@ -7115,8 +7115,8 @@
       }
     ],
     "provenance": {
-      "country_code": "EG",
-      "country_name": "Egypt",
+      "country_code": "IL",
+      "country_name": "Israel",
       "region": null,
       "city": "Tel Aviv",
       "recorded_by": "Ben, Avi Kumar",
@@ -7193,10 +7193,10 @@
       }
     ],
     "provenance": {
-      "country_code": "CV",
-      "country_name": "Cabo Verde",
+      "country_code": "IT",
+      "country_name": "Italy",
       "region": null,
-      "city": null,
+      "city": "Palermo",
       "recorded_by": "Alessandro Ienzi",
       "recording_date": null
     },
@@ -7563,10 +7563,10 @@
       }
     ],
     "provenance": {
-      "country_code": "ID",
-      "country_name": "Indonesia",
-      "region": "West Sulawesi",
-      "city": "Mamuju",
+      "country_code": "TW",
+      "country_name": "Taiwan",
+      "region": null,
+      "city": "Taoyuan City",
       "recorded_by": "Teddy Nee",
       "recording_date": null
     },
@@ -8604,9 +8604,9 @@
       }
     ],
     "provenance": {
-      "country_code": "RU",
-      "country_name": "Russia",
-      "region": "Sakha Republic",
+      "country_code": "CA",
+      "country_name": "Canada",
+      "region": "Alberta",
       "city": null,
       "recorded_by": null,
       "recording_date": null
@@ -8824,9 +8824,9 @@
       }
     ],
     "provenance": {
-      "country_code": "CN",
-      "country_name": "China",
-      "region": "Guangxi",
+      "country_code": "CA",
+      "country_name": "Canada",
+      "region": "Ontario",
       "city": null,
       "recorded_by": "Edwin Boc",
       "recording_date": null
@@ -9323,10 +9323,10 @@
       }
     ],
     "provenance": {
-      "country_code": "BR",
-      "country_name": "Brazil",
+      "country_code": "HU",
+      "country_name": "Hungary",
       "region": null,
-      "city": null,
+      "city": "Budapest",
       "recorded_by": "Gian Pablo Antonetti",
       "recording_date": null
     },
@@ -9628,10 +9628,10 @@
       }
     ],
     "provenance": {
-      "country_code": "MW",
-      "country_name": "Malawi",
+      "country_code": "ZM",
+      "country_name": "Zambia",
       "region": null,
-      "city": null,
+      "city": "Lusaka",
       "recorded_by": "Kristen Tcherneshoff and Daniel Bögre Udell",
       "recording_date": null
     },
@@ -9840,10 +9840,10 @@
       }
     ],
     "provenance": {
-      "country_code": "AU",
-      "country_name": "Australia",
-      "region": "Western Australia",
-      "city": null,
+      "country_code": "SE",
+      "country_name": "Sweden",
+      "region": null,
+      "city": "Stockholm",
       "recorded_by": "Cameron Willis and Kristen Tcherneshoff",
       "recording_date": null
     },
@@ -10165,10 +10165,10 @@
       }
     ],
     "provenance": {
-      "country_code": "BJ",
-      "country_name": "Benin",
+      "country_code": "SE",
+      "country_name": "Sweden",
       "region": null,
-      "city": null,
+      "city": "Stockholm",
       "recorded_by": "Kristen Tcherneshoff, Cameron Willis",
       "recording_date": null
     },
@@ -10459,10 +10459,10 @@
       }
     ],
     "provenance": {
-      "country_code": "NG",
-      "country_name": "Nigeria",
+      "country_code": "SE",
+      "country_name": "Sweden",
       "region": null,
-      "city": null,
+      "city": "Stockholm",
       "recorded_by": "Kristen Tcherneshoff, Daniel Bögre Udell",
       "recording_date": null
     },
@@ -11580,9 +11580,9 @@
       }
     ],
     "provenance": {
-      "country_code": "MM",
-      "country_name": "Myanmar",
-      "region": "Rakhine State",
+      "country_code": "BD",
+      "country_name": "Bangladesh",
+      "region": "Camp 4, Rohingya Refugee Camp",
       "city": null,
       "recorded_by": "Kasha Rigby",
       "recording_date": null
@@ -11867,8 +11867,8 @@
       }
     ],
     "provenance": {
-      "country_code": "CM",
-      "country_name": "Cameroon",
+      "country_code": "CN",
+      "country_name": "China",
       "region": "Hunan",
       "city": "Changsha",
       "recorded_by": "Kristen Tcherneshoff, Subhashish Panigrahi",
@@ -12161,10 +12161,10 @@
       }
     ],
     "provenance": {
-      "country_code": "ES",
-      "country_name": "Spain",
-      "region": "Galicia",
-      "city": null,
+      "country_code": "SE",
+      "country_name": "Sweden",
+      "region": null,
+      "city": "Stockholm",
       "recorded_by": "Cameron Willis",
       "recording_date": null
     },
@@ -13215,10 +13215,10 @@
       }
     ],
     "provenance": {
-      "country_code": "IN",
-      "country_name": "India",
-      "region": null,
-      "city": "Bijapur",
+      "country_code": "US",
+      "country_name": "United States",
+      "region": "New Jersey",
+      "city": null,
       "recorded_by": "Krishna Rao",
       "recording_date": null
     },
@@ -13285,10 +13285,10 @@
       }
     ],
     "provenance": {
-      "country_code": "SN",
-      "country_name": "Senegal",
+      "country_code": "GN",
+      "country_name": "Guinea",
       "region": null,
-      "city": null,
+      "city": "Labe",
       "recorded_by": "Peace Corps volunteer Pete",
       "recording_date": null
     },
@@ -13428,9 +13428,9 @@
       }
     ],
     "provenance": {
-      "country_code": "RU",
-      "country_name": "Russia",
-      "region": "Tuva",
+      "country_code": "MN",
+      "country_name": "Mongolia",
+      "region": null,
       "city": null,
       "recorded_by": "Sildis Oorzhak",
       "recording_date": null
@@ -13636,10 +13636,10 @@
       }
     ],
     "provenance": {
-      "country_code": "GT",
-      "country_name": "Guatemala",
-      "region": "El Quiché",
-      "city": "Sacapulas",
+      "country_code": "PE",
+      "country_name": "Peru",
+      "region": null,
+      "city": "Cusco",
       "recorded_by": "Daniel Bögre Udell",
       "recording_date": null
     },
@@ -14466,9 +14466,9 @@
       }
     ],
     "provenance": {
-      "country_code": "MM",
-      "country_name": "Myanmar",
-      "region": "Rakhine State",
+      "country_code": "BD",
+      "country_name": "Bangladesh",
+      "region": "Camp 4, Rohingya Refugee Camp",
       "city": null,
       "recorded_by": "Kasha Rigby",
       "recording_date": null
@@ -14698,10 +14698,10 @@
       }
     ],
     "provenance": {
-      "country_code": "NP",
-      "country_name": "Nepal",
-      "region": null,
-      "city": null,
+      "country_code": "IN",
+      "country_name": "India",
+      "region": "Jharkhand",
+      "city": "Bokaro",
       "recorded_by": "Hardeep Singh",
       "recording_date": null
     },
@@ -15104,10 +15104,10 @@
       }
     ],
     "provenance": {
-      "country_code": "PK",
-      "country_name": "Pakistan",
-      "region": "Balochistan",
-      "city": null,
+      "country_code": "GB",
+      "country_name": "United Kingdom",
+      "region": null,
+      "city": "London",
       "recorded_by": "Jacob Haines",
       "recording_date": null
     },
@@ -15160,10 +15160,10 @@
       }
     ],
     "provenance": {
-      "country_code": "MX",
-      "country_name": "Mexico",
-      "region": "Hidalgo",
-      "city": null,
+      "country_code": "PE",
+      "country_name": "Peru",
+      "region": null,
+      "city": "Cusco",
       "recorded_by": "Daniel Bögre Udell",
       "recording_date": null
     },
@@ -15218,10 +15218,10 @@
       }
     ],
     "provenance": {
-      "country_code": "IT",
-      "country_name": "Italy",
-      "region": "Abruzzo",
-      "city": null,
+      "country_code": "GB",
+      "country_name": "United Kingdom",
+      "region": "Norfolk",
+      "city": "Norwich",
       "recorded_by": "Claudio DiDomenico",
       "recording_date": null
     },
@@ -15277,8 +15277,8 @@
       }
     ],
     "provenance": {
-      "country_code": "VN",
-      "country_name": "Vietnam",
+      "country_code": "CA",
+      "country_name": "Canada",
       "region": null,
       "city": null,
       "recorded_by": "Edwin Boc",
@@ -15388,10 +15388,10 @@
       }
     ],
     "provenance": {
-      "country_code": "ES",
-      "country_name": "Spain",
-      "region": "Basque Country",
-      "city": null,
+      "country_code": "SE",
+      "country_name": "Sweden",
+      "region": null,
+      "city": "Stockholm",
       "recorded_by": "Kristen Tcherneshoff",
       "recording_date": null
     },
@@ -15508,8 +15508,8 @@
       }
     ],
     "provenance": {
-      "country_code": "CW",
-      "country_name": "Curaçao",
+      "country_code": "AW",
+      "country_name": "Aruba",
       "region": null,
       "city": null,
       "recorded_by": "Irena Dahl",
@@ -15606,10 +15606,10 @@
       }
     ],
     "provenance": {
-      "country_code": "ZA",
-      "country_name": "South Africa",
+      "country_code": "RU",
+      "country_name": "Russia",
       "region": null,
-      "city": null,
+      "city": "Yakutsk",
       "recorded_by": "Kristen Tcherneshoff",
       "recording_date": null
     },
@@ -15771,10 +15771,10 @@
       }
     ],
     "provenance": {
-      "country_code": "IN",
-      "country_name": "India",
+      "country_code": "TW",
+      "country_name": "Taiwan",
       "region": null,
-      "city": null,
+      "city": "Taoyuan City",
       "recorded_by": "Teddy Nee",
       "recording_date": null
     },
@@ -16189,9 +16189,9 @@
       }
     ],
     "provenance": {
-      "country_code": "TO",
-      "country_name": "Tonga",
-      "region": "Niuafo'ou",
+      "country_code": "US",
+      "country_name": "United States",
+      "region": "Michigan",
       "city": null,
       "recorded_by": "Nicholas",
       "recording_date": null
@@ -16363,10 +16363,10 @@
       }
     ],
     "provenance": {
-      "country_code": "PY",
-      "country_name": "Paraguay",
-      "region": "Gran Chaco",
-      "city": null,
+      "country_code": "US",
+      "country_name": "United States",
+      "region": "Pennsylvania",
+      "city": "Pittsburgh",
       "recorded_by": "Daniel Bögre Udell",
       "recording_date": null
     },
@@ -16587,8 +16587,8 @@
       }
     ],
     "provenance": {
-      "country_code": "UA",
-      "country_name": "Ukraine",
+      "country_code": "SE",
+      "country_name": "Sweden",
       "region": null,
       "city": null,
       "recorded_by": "Kristen Tcherneshoff",
@@ -16978,9 +16978,9 @@
       }
     ],
     "provenance": {
-      "country_code": "HR",
-      "country_name": "Croatia",
-      "region": null,
+      "country_code": "US",
+      "country_name": "United States",
+      "region": "Connecticut",
       "city": null,
       "recorded_by": "Cameron Willis and Daniel Bogre Udell",
       "recording_date": null
@@ -17033,10 +17033,10 @@
       }
     ],
     "provenance": {
-      "country_code": "SL",
-      "country_name": "Sierra Leone",
+      "country_code": "US",
+      "country_name": "United States",
       "region": null,
-      "city": null,
+      "city": "Washington, D.C.",
       "recorded_by": "Dorian",
       "recording_date": null
     },
@@ -17090,8 +17090,8 @@
       }
     ],
     "provenance": {
-      "country_code": "PT",
-      "country_name": "Portugal",
+      "country_code": "NL",
+      "country_name": "Netherlands",
       "region": null,
       "city": null,
       "recorded_by": "Guillem Belmar",
@@ -17315,10 +17315,10 @@
       }
     ],
     "provenance": {
-      "country_code": "AM",
-      "country_name": "Armenia",
-      "region": "Artsakh",
-      "city": null,
+      "country_code": "SE",
+      "country_name": "Sweden",
+      "region": null,
+      "city": "Stockholm",
       "recorded_by": "Kristen Tcherneshoff",
       "recording_date": null
     },
@@ -17539,8 +17539,8 @@
       }
     ],
     "provenance": {
-      "country_code": "KZ",
-      "country_name": "Kazakhstan",
+      "country_code": "TW",
+      "country_name": "Taiwan",
       "region": null,
       "city": null,
       "recorded_by": "Teddy Nee",
@@ -17805,8 +17805,8 @@
       }
     ],
     "provenance": {
-      "country_code": "IN",
-      "country_name": "India",
+      "country_code": "HK",
+      "country_name": "Hong Kong",
       "region": null,
       "city": null,
       "recorded_by": null,
@@ -17854,9 +17854,9 @@
       }
     ],
     "provenance": {
-      "country_code": "IN",
-      "country_name": "India",
-      "region": "Andhra Pradesh",
+      "country_code": "DE",
+      "country_name": "Germany",
+      "region": null,
       "city": null,
       "recorded_by": null,
       "recording_date": null
@@ -18136,10 +18136,10 @@
       }
     ],
     "provenance": {
-      "country_code": "DE",
-      "country_name": "Germany",
+      "country_code": "ZA",
+      "country_name": "South Africa",
       "region": null,
-      "city": null,
+      "city": "Cape Town",
       "recorded_by": "Daniel Bögre Udell",
       "recording_date": null
     },
@@ -18489,10 +18489,10 @@
       }
     ],
     "provenance": {
-      "country_code": "TR",
-      "country_name": "Turkey",
+      "country_code": "JO",
+      "country_name": "Jordan",
       "region": null,
-      "city": null,
+      "city": "Amman",
       "recorded_by": "John Kazaklis",
       "recording_date": null
     },
@@ -19065,10 +19065,10 @@
       }
     ],
     "provenance": {
-      "country_code": "TH",
-      "country_name": "Thailand",
+      "country_code": "TW",
+      "country_name": "Taiwan",
       "region": null,
-      "city": null,
+      "city": "Taoyuan City",
       "recorded_by": "Teddy Nee",
       "recording_date": null
     },
@@ -19343,9 +19343,9 @@
       }
     ],
     "provenance": {
-      "country_code": "SY",
-      "country_name": "Syria",
-      "region": null,
+      "country_code": "DE",
+      "country_name": "Germany",
+      "region": "North Rhine-Westphalia",
       "city": null,
       "recorded_by": "Mohamad Saeed",
       "recording_date": null
@@ -19593,10 +19593,10 @@
       }
     ],
     "provenance": {
-      "country_code": "PH",
-      "country_name": "Philippines",
-      "region": "Bicol",
-      "city": null,
+      "country_code": "US",
+      "country_name": "United States",
+      "region": null,
+      "city": "New York City",
       "recorded_by": "Jose Antonio Gerundio Piscano and Daniel Bögre Udell",
       "recording_date": null
     },
@@ -19698,9 +19698,9 @@
       }
     ],
     "provenance": {
-      "country_code": "IT",
-      "country_name": "Italy",
-      "region": "Lombardy",
+      "country_code": "EC",
+      "country_name": "Ecuador",
+      "region": null,
       "city": null,
       "recorded_by": "Matteo",
       "recording_date": null
@@ -19929,10 +19929,10 @@
       }
     ],
     "provenance": {
-      "country_code": "PH",
-      "country_name": "Philippines",
-      "region": "Ilocos",
-      "city": null,
+      "country_code": "US",
+      "country_name": "United States",
+      "region": null,
+      "city": "New York City",
       "recorded_by": "Jose Antonio Gerundio Piscano and Daniel Bogre Udell",
       "recording_date": null
     },
@@ -19978,10 +19978,10 @@
       }
     ],
     "provenance": {
-      "country_code": "TN",
-      "country_name": "Tunisia",
+      "country_code": "DE",
+      "country_name": "Germany",
       "region": null,
-      "city": null,
+      "city": "Berlin",
       "recorded_by": "Anass Sedrati",
       "recording_date": null
     },
@@ -20244,10 +20244,10 @@
       }
     ],
     "provenance": {
-      "country_code": "AZ",
-      "country_name": "Azerbaijan",
-      "region": "Quba District",
-      "city": "Cek",
+      "country_code": "DE",
+      "country_name": "Germany",
+      "region": null,
+      "city": "Berlin",
       "recorded_by": "Anass Sedrati",
       "recording_date": null
     },
@@ -20575,10 +20575,10 @@
       }
     ],
     "provenance": {
-      "country_code": "IN",
-      "country_name": "India",
-      "region": "Kerala",
-      "city": null,
+      "country_code": "ZA",
+      "country_name": "South Africa",
+      "region": null,
+      "city": "Cape Town",
       "recorded_by": "Daniel Bögre Udell",
       "recording_date": null
     },
@@ -20944,10 +20944,10 @@
       }
     ],
     "provenance": {
-      "country_code": "GH",
-      "country_name": "Ghana",
-      "region": "Northern Region",
-      "city": null,
+      "country_code": "ZA",
+      "country_name": "South Africa",
+      "region": null,
+      "city": "Cape Town",
       "recorded_by": "Daniel Bögre Udell",
       "recording_date": null
     },
@@ -21042,10 +21042,10 @@
       }
     ],
     "provenance": {
-      "country_code": "NG",
-      "country_name": "Nigeria",
+      "country_code": "ZA",
+      "country_name": "South Africa",
       "region": null,
-      "city": null,
+      "city": "Cape Town",
       "recorded_by": "Daniel Bogre Udell",
       "recording_date": null
     },
@@ -21316,9 +21316,9 @@
       }
     ],
     "provenance": {
-      "country_code": "IN",
-      "country_name": "India",
-      "region": "Odisha",
+      "country_code": "CN",
+      "country_name": "China",
+      "region": "Hunan",
       "city": "Changsha",
       "recorded_by": "Kristen Tcherneshoff",
       "recording_date": null
@@ -21567,10 +21567,10 @@
       }
     ],
     "provenance": {
-      "country_code": "ZM",
-      "country_name": "Zambia",
+      "country_code": "ZA",
+      "country_name": "South Africa",
       "region": null,
-      "city": null,
+      "city": "Cape Town",
       "recorded_by": "Daniel Bogre Udell",
       "recording_date": null
     },
@@ -21614,10 +21614,10 @@
       }
     ],
     "provenance": {
-      "country_code": "PE",
-      "country_name": "Peru",
-      "region": "Cusco",
-      "city": null,
+      "country_code": "US",
+      "country_name": "United States",
+      "region": "Georgia",
+      "city": "Atlanta",
       "recorded_by": "David Ancalle",
       "recording_date": null
     },
@@ -21661,9 +21661,9 @@
       }
     ],
     "provenance": {
-      "country_code": "SN",
-      "country_name": "Senegal",
-      "region": null,
+      "country_code": "TW",
+      "country_name": "Taiwan",
+      "region": "Zhongli District",
       "city": null,
       "recorded_by": "Teddy Nee",
       "recording_date": null
@@ -21805,8 +21805,8 @@
       }
     ],
     "provenance": {
-      "country_code": "UG",
-      "country_name": "Uganda",
+      "country_code": "NA",
+      "country_name": "Namibia",
       "region": null,
       "city": null,
       "recorded_by": "Daniel Bögre Udell",
@@ -21915,8 +21915,8 @@
       }
     ],
     "provenance": {
-      "country_code": "DZ",
-      "country_name": "Algeria",
+      "country_code": "DE",
+      "country_name": "Germany",
       "region": null,
       "city": null,
       "recorded_by": "Anass Sedrati",
@@ -21962,8 +21962,8 @@
       }
     ],
     "provenance": {
-      "country_code": "CN",
-      "country_name": "China",
+      "country_code": "TW",
+      "country_name": "Taiwan",
       "region": null,
       "city": null,
       "recorded_by": "Teddy Nee",
@@ -22009,9 +22009,9 @@
       }
     ],
     "provenance": {
-      "country_code": "IT",
-      "country_name": "Italy",
-      "region": "Sardinia",
+      "country_code": "MX",
+      "country_name": "Mexico",
+      "region": "Sonora",
       "city": null,
       "recorded_by": null,
       "recording_date": null
@@ -22059,10 +22059,10 @@
       }
     ],
     "provenance": {
-      "country_code": "MM",
-      "country_name": "Myanmar",
+      "country_code": "TW",
+      "country_name": "Taiwan",
       "region": null,
-      "city": null,
+      "city": "Taipei City",
       "recorded_by": "Teddy Nee",
       "recording_date": null
     },
@@ -22356,9 +22356,9 @@
       }
     ],
     "provenance": {
-      "country_code": "MX",
-      "country_name": "Mexico",
-      "region": "Puebla",
+      "country_code": "PE",
+      "country_name": "Peru",
+      "region": null,
       "city": null,
       "recorded_by": "Daniel Bogre Udell",
       "recording_date": null
@@ -22411,10 +22411,10 @@
       }
     ],
     "provenance": {
-      "country_code": "NG",
-      "country_name": "Nigeria",
-      "region": "Akwa Ibom",
-      "city": null,
+      "country_code": "GB",
+      "country_name": "United Kingdom",
+      "region": null,
+      "city": "Bedford",
       "recorded_by": "Alex Edun",
       "recording_date": null
     },
@@ -22466,10 +22466,10 @@
       }
     ],
     "provenance": {
-      "country_code": "ZA",
-      "country_name": "South Africa",
+      "country_code": "ID",
+      "country_name": "Indonesia",
       "region": null,
-      "city": null,
+      "city": "Jakarta",
       "recorded_by": "Fiel Sahir",
       "recording_date": null
     },
@@ -22518,9 +22518,9 @@
       }
     ],
     "provenance": {
-      "country_code": "MG",
-      "country_name": "Madagascar",
-      "region": null,
+      "country_code": "MX",
+      "country_name": "Mexico",
+      "region": "Sonora",
       "city": null,
       "recorded_by": "Harry Wilson",
       "recording_date": null
@@ -22863,10 +22863,10 @@
       }
     ],
     "provenance": {
-      "country_code": "EC",
-      "country_name": "Ecuador",
-      "region": "Imbabura",
-      "city": "Otavalo",
+      "country_code": "PE",
+      "country_name": "Peru",
+      "region": null,
+      "city": null,
       "recorded_by": "Daniel Bogre Udell",
       "recording_date": null
     },
@@ -22967,9 +22967,9 @@
       }
     ],
     "provenance": {
-      "country_code": "ES",
-      "country_name": "Spain",
-      "region": "Asturias",
+      "country_code": "CA",
+      "country_name": "Canada",
+      "region": "Quebec",
       "city": null,
       "recorded_by": "Daniel Bogre Udell",
       "recording_date": null
@@ -23016,8 +23016,8 @@
       }
     ],
     "provenance": {
-      "country_code": "UG",
-      "country_name": "Uganda",
+      "country_code": "NA",
+      "country_name": "Namibia",
       "region": null,
       "city": null,
       "recorded_by": "Daniel Bogre Udell",
@@ -23327,10 +23327,10 @@
       }
     ],
     "provenance": {
-      "country_code": "GH",
-      "country_name": "Ghana",
-      "region": "Savannah Region",
-      "city": null,
+      "country_code": "DE",
+      "country_name": "Germany",
+      "region": null,
+      "city": "Düsseldorf",
       "recorded_by": "Fiel Sahir",
       "recording_date": null
     },
@@ -23674,9 +23674,9 @@
       }
     ],
     "provenance": {
-      "country_code": "US",
-      "country_name": "United States",
-      "region": "Navajo Nation",
+      "country_code": "PE",
+      "country_name": "Peru",
+      "region": null,
       "city": null,
       "recorded_by": "Daniel Bogre Udell",
       "recording_date": null
@@ -23776,8 +23776,8 @@
       }
     ],
     "provenance": {
-      "country_code": "IR",
-      "country_name": "Iran",
+      "country_code": "US",
+      "country_name": "United States",
       "region": null,
       "city": null,
       "recorded_by": "Tushar Rakheja",
@@ -23843,10 +23843,10 @@
       }
     ],
     "provenance": {
-      "country_code": "CA",
-      "country_name": "Canada",
+      "country_code": "BE",
+      "country_name": "Belgium",
       "region": null,
-      "city": null,
+      "city": "Brussels",
       "recorded_by": "Bryan Lammens",
       "recording_date": null
     },
@@ -24178,10 +24178,10 @@
       }
     ],
     "provenance": {
-      "country_code": "MA",
-      "country_name": "Morocco",
-      "region": "Rif",
-      "city": null,
+      "country_code": "CU",
+      "country_name": "Cuba",
+      "region": null,
+      "city": "Havana",
       "recorded_by": null,
       "recording_date": null
     },
@@ -24237,10 +24237,10 @@
       }
     ],
     "provenance": {
-      "country_code": "NR",
-      "country_name": "Nauru",
+      "country_code": "TW",
+      "country_name": "Taiwan",
       "region": null,
-      "city": null,
+      "city": "Taoyuan City",
       "recorded_by": "Teddy Nee",
       "recording_date": null
     },
@@ -24518,9 +24518,9 @@
       }
     ],
     "provenance": {
-      "country_code": "PG",
-      "country_name": "Papua New Guinea",
-      "region": null,
+      "country_code": "TW",
+      "country_name": "Taiwan",
+      "region": "Guishan district",
       "city": "Taoyuan City",
       "recorded_by": "Teddy Nee",
       "recording_date": null
@@ -24702,10 +24702,10 @@
       }
     ],
     "provenance": {
-      "country_code": "MA",
-      "country_name": "Morocco",
-      "region": "Souss-Massa",
-      "city": null,
+      "country_code": "CU",
+      "country_name": "Cuba",
+      "region": null,
+      "city": "Trinidad",
       "recorded_by": "Abderrahman Ait-Ali",
       "recording_date": null
     },
@@ -24820,10 +24820,10 @@
       }
     ],
     "provenance": {
-      "country_code": "TV",
-      "country_name": "Tuvalu",
+      "country_code": "TW",
+      "country_name": "Taiwan",
       "region": null,
-      "city": null,
+      "city": "Taoyuan City",
       "recorded_by": "Teddy Nee",
       "recording_date": null
     },
@@ -24877,10 +24877,10 @@
       }
     ],
     "provenance": {
-      "country_code": "MA",
-      "country_name": "Morocco",
+      "country_code": "SE",
+      "country_name": "Sweden",
       "region": null,
-      "city": null,
+      "city": "Stockholm",
       "recorded_by": "Anass Sedrati",
       "recording_date": null
     },
@@ -24937,10 +24937,10 @@
       }
     ],
     "provenance": {
-      "country_code": "IN",
-      "country_name": "India",
-      "region": "West Bengal",
-      "city": null,
+      "country_code": "DE",
+      "country_name": "Germany",
+      "region": null,
+      "city": "Düsseldorf",
       "recorded_by": "Fiel Sahir",
       "recording_date": null
     },
@@ -25555,10 +25555,10 @@
       }
     ],
     "provenance": {
-      "country_code": "ID",
-      "country_name": "Indonesia",
-      "region": "Banten",
-      "city": null,
+      "country_code": "TW",
+      "country_name": "Taiwan",
+      "region": null,
+      "city": "Taoyuan City",
       "recorded_by": "Teddy Nee",
       "recording_date": null
     },
@@ -25628,10 +25628,10 @@
       }
     ],
     "provenance": {
-      "country_code": "BF",
-      "country_name": "Burkina Faso",
+      "country_code": "TW",
+      "country_name": "Taiwan",
       "region": null,
-      "city": null,
+      "city": "Taipei City",
       "recorded_by": "Teddy Nee",
       "recording_date": null
     },
@@ -25825,10 +25825,10 @@
       }
     ],
     "provenance": {
-      "country_code": "MX",
-      "country_name": "Mexico",
-      "region": "Oaxaca",
-      "city": "San Lucas Quiaviní",
+      "country_code": "PE",
+      "country_name": "Peru",
+      "region": null,
+      "city": "Cusco",
       "recorded_by": "Daniel Bogre Udell",
       "recording_date": null
     },
@@ -25951,10 +25951,10 @@
       }
     ],
     "provenance": {
-      "country_code": "NC",
-      "country_name": "New Caledonia",
+      "country_code": "PE",
+      "country_name": "Peru",
       "region": null,
-      "city": "Isle of Pines",
+      "city": "Cusco",
       "recorded_by": "Daniel Bogre Udell",
       "recording_date": null
     },
@@ -26014,10 +26014,10 @@
       }
     ],
     "provenance": {
-      "country_code": "SY",
-      "country_name": "Syria",
+      "country_code": "US",
+      "country_name": "United States",
       "region": null,
-      "city": null,
+      "city": "Dallas",
       "recorded_by": "Tushar Rakheja",
       "recording_date": null
     },
@@ -26314,10 +26314,10 @@
       }
     ],
     "provenance": {
-      "country_code": "RO",
-      "country_name": "Romania",
+      "country_code": "AL",
+      "country_name": "Albania",
       "region": null,
-      "city": null,
+      "city": "Tirana",
       "recorded_by": "Plator Gashi",
       "recording_date": null
     },
@@ -26545,10 +26545,10 @@
       }
     ],
     "provenance": {
-      "country_code": "CA",
-      "country_name": "Canada",
-      "region": "Quebec",
-      "city": null,
+      "country_code": "SI",
+      "country_name": "Slovenia",
+      "region": null,
+      "city": "Ljubljana",
       "recorded_by": "Maxime Rioux",
       "recording_date": null
     },
@@ -26859,10 +26859,10 @@
       }
     ],
     "provenance": {
-      "country_code": "VU",
-      "country_name": "Vanuatu",
-      "region": "Torba",
-      "city": "Gaua Island",
+      "country_code": "US",
+      "country_name": "United States",
+      "region": null,
+      "city": "Minneapolis",
       "recorded_by": "Richard Benton",
       "recording_date": null
     },
@@ -26978,10 +26978,10 @@
       }
     ],
     "provenance": {
-      "country_code": "LK",
-      "country_name": "Sri Lanka",
+      "country_code": "DE",
+      "country_name": "Germany",
       "region": null,
-      "city": null,
+      "city": "Dusseldorf",
       "recorded_by": "Fiel Sahir",
       "recording_date": null
     },
@@ -27095,10 +27095,10 @@
       }
     ],
     "provenance": {
-      "country_code": "NL",
-      "country_name": "Netherlands",
-      "region": "North Brabant",
-      "city": null,
+      "country_code": "SK",
+      "country_name": "Slovakia",
+      "region": null,
+      "city": "Bratislava",
       "recorded_by": "Fiel Sahir",
       "recording_date": null
     },
@@ -27452,10 +27452,10 @@
       }
     ],
     "provenance": {
-      "country_code": "HT",
-      "country_name": "Haiti",
+      "country_code": "US",
+      "country_name": "United States",
       "region": null,
-      "city": null,
+      "city": "New York City",
       "recorded_by": "Elise Lieberman",
       "recording_date": null
     },
@@ -33498,10 +33498,10 @@
       }
     ],
     "provenance": {
-      "country_code": "PW",
-      "country_name": "Palau",
+      "country_code": "US",
+      "country_name": "United States",
       "region": null,
-      "city": null,
+      "city": "New York City",
       "recorded_by": "Elise Lieberman",
       "recording_date": null
     },
