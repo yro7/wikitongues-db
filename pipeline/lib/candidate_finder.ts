@@ -85,7 +85,11 @@ export function extractNamesFromTitle(title: string): { speaker: string | null; 
   const clean = title.trim();
 
   // Pattern: "WIKITONGUES: Speaker speaking Language" or "Speaker speaking Language"
-  const speakingMatch = clean.match(/(?:WIKITONGUES:\s*)?([A-ZÀ-Ža-z\s'’]+?)\s+speaking\s+(?:the\s+)?([A-ZÀ-Ža-z\s'’]+?)(?:\s+language|\s*\||\s*\(|$)/i);
+  // A pipe without adjacent whitespace can be a click consonant (Ju|’hoan).
+  const speakingMatch = clean
+    .split(/\s+\|\s*|\s*\|\s+/)
+    .map((part) => part.match(/^(?:WIKITONGUES:\s*)?(.+?)\s+speaking\s+(?:the\s+)?(.+?)(?:\s+language)?$/i))
+    .find((match) => match !== null);
   if (speakingMatch) {
     return {
       speaker: speakingMatch[1].trim(),
@@ -125,6 +129,12 @@ export function findCandidates(title: string, description: string = ''): Candida
 
   if (language) {
     searchQueries.push(language);
+    // Keep qualifiers attached to their language; isolated words such as
+    // "Southwestern" can name unrelated Glottolog dialect nodes.
+    if (language.includes('(')) {
+      searchQueries.push(language.replace(/[()]/g, '').trim());
+      searchQueries.push(language.replace(/\([^)]*\)/g, ' ').replace(/\s+/g, ' ').trim());
+    }
     // Split compound labels (e.g. "South Bolivian Quechua" -> ["South Bolivian Quechua", "Quechua"])
     const words = language.split(/\s+/);
     if (words.length > 1) {
@@ -157,7 +167,7 @@ export function findCandidates(title: string, description: string = ''): Candida
         if (!seenKeys.has(key)) {
           seenKeys.add(key);
           results.push({
-            matchedLabel: query,
+            matchedLabel: language ?? query,
             iso639_3: directIsoCode,
             isoName: isoEntry.name,
             glottocode: glottoRow.code,
@@ -183,7 +193,7 @@ export function findCandidates(title: string, description: string = ''): Candida
         if (!seenKeys.has(key)) {
           seenKeys.add(key);
           results.push({
-            matchedLabel: query,
+            matchedLabel: language ?? query,
             iso639_3: isoCode,
             isoName: isoEntry.name,
             glottocode: grow.code,

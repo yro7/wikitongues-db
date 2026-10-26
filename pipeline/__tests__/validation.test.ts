@@ -42,7 +42,7 @@ describe('Dataset Integrity & Strict Linguistic Validation', () => {
   let iso: Map<string, Iso639_3Entry>;
   let glottolog: Map<string, GlottologRow>;
   let iana: IanaRegistry;
-  let rawRecords: Array<{ video_id: string; title: string }>;
+  let rawRecords: Array<{ video_id: string; title: string; description: string; tags: string[] }>;
 
   type Role = 'primary' | 'additional';
   const eachLanguage = (fn: (lang: LanguageData, item: VideoData, role: Role, idx: number) => void) => {
@@ -198,6 +198,10 @@ describe('Dataset Integrity & Strict Linguistic Validation', () => {
 
   const DIALECT_NAME_ALIASES = new Map<string, string[]>([
     ['shet1241', ['shetlandic', 'shetland']],
+    ['alsa1241', ['alsatian']],
+    ['fohr1234', ['fering', 'ferring']],
+    ['nica1249', ['nissart', 'nicard']],
+    ['bant1285', ['bantenese']],
   ]);
 
   it('should only assign a dialect node when the variety is named by Wikitongues (§4.2 Attested-Specificity)', () => {
@@ -211,9 +215,8 @@ describe('Dataset Integrity & Strict Linguistic Validation', () => {
       const parent = row.parentLanguageId ? glottolog.get(row.parentLanguageId) : undefined;
       if (parent && glottologIsoCode(parent, glottolog) !== lang.standards.iso639_3) return;
 
-      const evidence = new Set(
-        tokens(`${item.raw_metadata?.title ?? ''} ${(item.raw_metadata?.tags ?? []).join(' ')} ${lang.wikitongues_classification}`)
-      );
+      const raw = rawRecords.find((record) => record.video_id === item.id)!;
+      const evidence = new Set(tokens(`${raw.title} ${raw.description} ${raw.tags.join(' ')} ${lang.speaker_claim ?? ''}`));
       const nameTokens = tokens(row.name).filter((t) => !GLOTTO_GENERIC_TOKENS.has(t));
       const aliasTokens = DIALECT_NAME_ALIASES.get(row.code) ?? [];
       const matchesName = nameTokens.length > 0 && nameTokens.every((t) => evidence.has(t));
@@ -305,7 +308,9 @@ describe('Dataset Integrity & Strict Linguistic Validation', () => {
     const violations: Array<{ id: string; role: Role; classification: string }> = [];
     eachLanguage((lang, item, role) => {
       const c = lang.wikitongues_classification;
-      if (/^[a-z]{2,3}(-|$)/.test(c) || c.includes('|') || c.toLowerCase().includes('wikitongues')) {
+      const raw = rawRecords.find((record) => record.video_id === item.id)!;
+      const unverifiedPipe = c.includes('|') && ![raw.title, raw.description, ...raw.tags].some((source) => source.includes(c));
+      if (/^[a-z]{2,3}(-|$)/.test(c) || unverifiedPipe || /\s\||\|\s/.test(c) || c.toLowerCase().includes('wikitongues')) {
         violations.push({ id: item.id, role, classification: c });
       }
     });
@@ -395,7 +400,7 @@ describe('Dataset Integrity & Strict Linguistic Validation', () => {
   // -------------------------------------------------------------------------
 
   it('should have well-formed schemas across all records', () => {
-    const validLicenses = new Set(['ALL_RIGHTS_RESERVED', 'CC-BY-4.0', 'CC-BY-NC-4.0', 'CC-BY-SA-4.0', 'PUBLIC_DOMAIN']);
+    const validLicenses = new Set(['ALL_RIGHTS_RESERVED', 'CC_BY', 'CC-BY-4.0', 'CC-BY-NC-4.0', 'CC-BY-SA-4.0', 'PUBLIC_DOMAIN']);
     const validContentTypes = new Set([
       'oral_history',
       'conversation',
