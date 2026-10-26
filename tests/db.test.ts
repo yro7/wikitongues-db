@@ -331,8 +331,8 @@ describe('WikitonguesDB API', () => {
     expect(searchResults.length).toBeGreaterThan(0);
     expect(searchResults.at(0)?.id).toBe('lstcnY-UXbs');
 
-    // Search for Quechua comic books
-    const queSearch = db.search('comic books Incan language');
+    // Search the current authored title of the Quechua preservation documentary.
+    const queSearch = db.search('preserving Incan language');
     expect(queSearch.length).toBeGreaterThan(0);
     expect(queSearch.at(0)?.id).toBe('nXBPa_wb3dM');
   });
