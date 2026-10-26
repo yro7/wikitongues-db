@@ -1111,7 +1111,7 @@
       "country_name": "Taiwan",
       "region": null,
       "city": "Taipei",
-      "recorded_by": "RightsCon 2025",
+      "recorded_by": null,
       "recording_date": null
     },
     "transcription": {
@@ -3631,7 +3631,7 @@
       "country_name": "United States",
       "region": null,
       "city": "Pittsburgh",
-      "recorded_by": "Nicholas Biniaz-Harris",
+      "recorded_by": "Dmitriy Babichenko",
       "recording_date": null
     },
     "transcription": {
@@ -8458,7 +8458,7 @@
     "speakers": [
       {
         "name": "Abel",
-        "role": "native",
+        "role": "second_language",
         "origin": "Brazil"
       }
     ],
@@ -9327,7 +9327,7 @@
       "country_name": "Hungary",
       "region": null,
       "city": "Budapest",
-      "recorded_by": "Gian Pablo Antonetti",
+      "recorded_by": "Stela Besenyei-Merger",
       "recording_date": null
     },
     "transcription": {
@@ -25947,7 +25947,7 @@
       {
         "name": "Sonia",
         "role": "native",
-        "origin": "New Caledonia"
+        "origin": null
       }
     ],
     "provenance": {
@@ -26855,7 +26855,7 @@
       {
         "name": "James",
         "role": "native",
-        "origin": "Vanuatu"
+        "origin": null
       }
     ],
     "provenance": {
@@ -32653,7 +32653,7 @@
       {
         "name": "Unknown",
         "role": "native",
-        "origin": null
+        "origin": "Nepal"
       }
     ],
     "provenance": {
@@ -34148,7 +34148,7 @@
       {
         "name": "Naoki",
         "role": "learner",
-        "origin": null
+        "origin": "Japan"
       }
     ],
     "provenance": {
@@ -35055,7 +35055,7 @@
       {
         "name": "Mario Ferreira",
         "role": "native",
-        "origin": null
+        "origin": "Shanghai, China"
       }
     ],
     "provenance": {
@@ -37569,7 +37569,7 @@
       {
         "name": "Abdurrahim",
         "role": "native",
-        "origin": null
+        "origin": "Kazakhstan"
       }
     ],
     "provenance": {
@@ -39735,7 +39735,7 @@
       {
         "name": "Simon",
         "role": "native",
-        "origin": null
+        "origin": "Turin Province, Italy"
       }
     ],
     "provenance": {
@@ -40552,7 +40552,7 @@
       {
         "name": "Pavel",
         "role": "native",
-        "origin": null
+        "origin": "near Minsk, Belarus"
       }
     ],
     "provenance": {
@@ -43053,7 +43053,7 @@
       {
         "name": "Manjunath Jois",
         "role": "native",
-        "origin": null
+        "origin": "Bangalore, India"
       }
     ],
     "provenance": {
@@ -43458,7 +43458,7 @@
       {
         "name": "Argo Cahyadi",
         "role": "native",
-        "origin": null
+        "origin": "Indonesia"
       }
     ],
     "provenance": {
@@ -43776,7 +43776,7 @@
       {
         "name": "Nila",
         "role": "native",
-        "origin": null
+        "origin": "Indonesia"
       }
     ],
     "provenance": {
@@ -44037,7 +44037,7 @@
     "speakers": [
       {
         "name": "Candela",
-        "role": "native",
+        "role": "second_language",
         "origin": null
       }
     ],
@@ -44949,7 +44949,7 @@
       {
         "name": "Anneli",
         "role": "native",
-        "origin": null
+        "origin": "Lund, Sweden"
       }
     ],
     "provenance": {
@@ -46772,7 +46772,7 @@
       {
         "name": "Martin",
         "role": "native",
-        "origin": null
+        "origin": "Scania/Skåne, Sweden"
       }
     ],
     "provenance": {
@@ -47162,8 +47162,8 @@
     "speakers": [
       {
         "name": "Manjusha",
-        "role": "native",
-        "origin": null
+        "role": "second_language",
+        "origin": "Andhra Pradesh, India"
       }
     ],
     "provenance": {
@@ -48163,7 +48163,7 @@
       {
         "name": "Presie",
         "role": "native",
-        "origin": null
+        "origin": "Davao City, Philippines"
       }
     ],
     "provenance": {
@@ -49799,7 +49799,7 @@
       {
         "name": "Jovana",
         "role": "native",
-        "origin": null
+        "origin": "Belgrade, Serbia"
       }
     ],
     "provenance": {
@@ -50829,7 +50829,7 @@
       {
         "name": "Ona",
         "role": "native",
-        "origin": null
+        "origin": "Mallorca, Spain"
       }
     ],
     "provenance": {
@@ -51497,7 +51497,7 @@
       {
         "name": "Frederico",
         "role": "native",
-        "origin": null
+        "origin": "São Paulo, Brazil"
       }
     ],
     "provenance": {
@@ -51554,7 +51554,7 @@
       {
         "name": "Clara",
         "role": "native",
-        "origin": null
+        "origin": "Zaragoza, Spain"
       }
     ],
     "provenance": {
@@ -51793,7 +51793,7 @@
       {
         "name": "Sofia",
         "role": "native",
-        "origin": null
+        "origin": "Saratov, Russia"
       }
     ],
     "provenance": {
