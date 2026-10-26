@@ -55068,8 +55068,11 @@
       "recording_date": null
     },
     "transcription": {
-      "has_subtitles": false,
-      "available_subtitles": [],
+      "has_subtitles": true,
+      "available_subtitles": [
+        "en",
+        "eo"
+      ],
       "native_text": "Saluton. Mia nomo estas Hiljardo, en Esperanto, kaj mi parolis Esperanton dum du monatoj. Mi havas dek kvar de jaroj. Mi lernis Esperanton por lerni pri aliaj kulturoj kaj aliaj popoloj. Esperanto helpas min multe. Mi ofte konversacias kun homoj de la mondo. Mi loĝas en Konektikuto en Usono. Mi amas lerni pri lingvoj kaj historio. Mi ankaŭ parolas anglan lingvon, francan lingvon, rusan lingvon, nederlandan lingvon, kaj afrikanson. Mi amas lerni novajn lingvojn , ĉar ĝi estas sana, kaj ĝi estas bona ekzerco por la cerbo. Dankon por rigardi.",
       "english_translation": "Hi. Mi name is \"Hiljardo\" [Hilliard], in Esperanto, and I have spoken Esperanto for two months. I am fourteen years old. I learned Esperanto to learn about foreign cultures and foreign peoples. Esperanto helps me a lot. I often converse with people from the world. I live in Connecticut in the United States of America. I like to learn about languages and history. I also speak English, French, Russian, Dutch, and Afrikaans. I like to learn new languages, because it is healthy, and it is a good exercise for the brain. Thanks for watching."
     },
