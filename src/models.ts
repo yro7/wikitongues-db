@@ -295,7 +295,7 @@ export class Video {
    * True if the video is licensed under any Creative Commons or Public Domain license.
    */
   public get isCreativeCommons(): boolean {
-    return this.license.startsWith('CC-BY') || this.license === 'PUBLIC_DOMAIN';
+    return this.license === 'CC_BY' || this.license.startsWith('CC-BY') || this.license === 'PUBLIC_DOMAIN';
   }
 
   /**

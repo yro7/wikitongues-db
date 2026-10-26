@@ -279,6 +279,17 @@ describe('WikitonguesDB API', () => {
     expect(durations).toEqual(sortedDesc);
   });
 
+  it('should include version-unspecified Attribution declarations in Creative Commons queries', () => {
+    const source = db.get('qpfxFvpLAJ8')!.toDict();
+    const custom = WikitonguesDB.fromRecords([
+      { ...source, id: 'attribution', license: 'CC_BY' },
+      { ...source, id: 'restricted', license: 'ALL_RIGHTS_RESERVED' },
+    ]);
+
+    expect(custom.query().creativeCommonsOnly().all().ids).toEqual(['attribution']);
+    expect(custom.query().license('CC_BY').all().ids).toEqual(['attribution']);
+  });
+
   it('should support subtitles filtering', () => {
     const withSubs = db.query().withSubtitles().all();
     const withoutSubs = db.query().withoutSubtitles().all();
