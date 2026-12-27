@@ -3108,6 +3108,15 @@
    "longitude": 41.159115,
    "familyId": "abkh1242"
   },
+  "acad1238": {
+   "name": "Acadian",
+   "level": "dialect",
+   "macroarea": "Eurasia",
+   "latitude": 48,
+   "longitude": 2,
+   "familyId": "indo1319",
+   "parentLanguageId": "stan1290"
+  },
   "achi1257": {
    "name": "Acehnese",
    "level": "language",
@@ -3243,6 +3252,14 @@
    "longitude": 121.348,
    "familyId": "aust1307"
   },
+  "apul1236": {
+   "name": "Apulian-Calabrian Greek",
+   "level": "language",
+   "macroarea": "Eurasia",
+   "latitude": 40.35,
+   "longitude": 18.166667,
+   "familyId": "indo1319"
+  },
   "arag1245": {
    "name": "Aragonese",
    "level": "language",
@@ -3342,6 +3359,15 @@
    "macroarea": "North America",
    "latitude": 57.75063711100006,
    "longitude": -134.71397864499994
+  },
+  "atiu1237": {
+   "name": "Atiu",
+   "level": "dialect",
+   "macroarea": "Papunesia",
+   "latitude": -21.23,
+   "longitude": -159.78,
+   "familyId": "aust1307",
+   "parentLanguageId": "raro1241"
   },
   "atla1278": {
    "name": "Atlantic-Congo",
@@ -3984,6 +4010,15 @@
    "longitude": -74,
    "familyId": "tupi1275"
   },
+  "coca1260": {
+   "name": "Cocama",
+   "level": "dialect",
+   "macroarea": "South America",
+   "latitude": -4.5,
+   "longitude": -74,
+   "familyId": "tupi1275",
+   "parentLanguageId": "coca1259"
+  },
   "coch1271": {
    "name": "Cochimi-Yuman",
    "level": "family",
@@ -4137,6 +4172,15 @@
    "longitude": 122.852,
    "familyId": "aust1307"
   },
+  "dela1252": {
+   "name": "Dela",
+   "level": "dialect",
+   "macroarea": "Papunesia",
+   "latitude": -10.8469,
+   "longitude": 122.852,
+   "familyId": "aust1307",
+   "parentLanguageId": "dela1251"
+  },
   "diml1238": {
    "name": "Dimli",
    "level": "language",
@@ -4183,6 +4227,24 @@
    "latitude": 9.291,
    "longitude": -4.5823,
    "familyId": "mand1469"
+  },
+  "dzhe1238": {
+   "name": "Dzhek",
+   "level": "dialect",
+   "macroarea": "Eurasia",
+   "latitude": 41.1811,
+   "longitude": 48.1846,
+   "familyId": "nakh1245",
+   "parentLanguageId": "kryt1240"
+  },
+  "east2276": {
+   "name": "Eastern Lombard",
+   "level": "dialect",
+   "macroarea": "Eurasia",
+   "latitude": 45.8817,
+   "longitude": 9.39509,
+   "familyId": "indo1319",
+   "parentLanguageId": "lomb1257"
   },
   "east2288": {
    "name": "East Frisian Low Saxon",
@@ -4713,6 +4775,24 @@
    "longitude": 20.5655,
    "familyId": "atla1278"
   },
+  "hess1238": {
+   "name": "Hessian",
+   "level": "dialect",
+   "macroarea": "Eurasia",
+   "latitude": 49.6839,
+   "longitude": 6.14931,
+   "familyId": "indo1319",
+   "parentLanguageId": "luxe1241"
+  },
+  "high1267": {
+   "name": "High Piemontese",
+   "level": "dialect",
+   "macroarea": "Eurasia",
+   "latitude": 45.4633,
+   "longitude": 8.32366,
+   "familyId": "indo1319",
+   "parentLanguageId": "piem1238"
+  },
   "hili1240": {
    "name": "Hiligaynon",
    "level": "language",
@@ -5068,6 +5148,15 @@
    "familyId": "mong1349",
    "parentLanguageId": "kalm1243"
   },
+  "kalo1259": {
+   "name": "Kalo (Keapara)",
+   "level": "dialect",
+   "macroarea": "Papunesia",
+   "latitude": -10.1342,
+   "longitude": 147.95,
+   "familyId": "aust1307",
+   "parentLanguageId": "keap1239"
+  },
   "kamb1297": {
    "name": "Kamba (Kenya)",
    "level": "language",
@@ -5091,6 +5180,15 @@
    "latitude": 28.9082,
    "longitude": -96.4856
   },
+  "kara1459": {
+   "name": "Gharabagh",
+   "level": "dialect",
+   "macroarea": "Eurasia",
+   "latitude": 40,
+   "longitude": 45,
+   "familyId": "indo1319",
+   "parentLanguageId": "nucl1235"
+  },
   "kara1465": {
    "name": "Karachay-Balkar",
    "level": "language",
@@ -5098,6 +5196,15 @@
    "latitude": 43.565,
    "longitude": 42.2606,
    "familyId": "turk1311"
+  },
+  "kara1480": {
+   "name": "Karanga (Atlantic-Congo)",
+   "level": "dialect",
+   "macroarea": "Africa",
+   "latitude": -17.20849,
+   "longitude": 29.75725,
+   "familyId": "atla1278",
+   "parentLanguageId": "shon1251"
   },
   "karb1241": {
    "name": "Hills Karbi",
@@ -5161,6 +5268,15 @@
    "latitude": -1.00166,
    "longitude": 37.1995,
    "familyId": "sign1238"
+  },
+  "keta1244": {
+   "name": "Ketama",
+   "level": "dialect",
+   "macroarea": "Africa",
+   "latitude": 34.9992,
+   "longitude": -4.51293,
+   "familyId": "afro1255",
+   "parentLanguageId": "senh1238"
   },
   "khar1287": {
    "name": "Kharia",
@@ -5264,6 +5380,15 @@
    "latitude": 18.404,
    "longitude": 73.994,
    "familyId": "indo1319"
+  },
+  "kono1266": {
+   "name": "Konobo",
+   "level": "dialect",
+   "macroarea": "Africa",
+   "latitude": 5.83555,
+   "longitude": -7.85454,
+   "familyId": "krua1234",
+   "parentLanguageId": "east2414"
   },
   "kore1280": {
    "name": "Korean",
@@ -5591,6 +5716,15 @@
    "longitude": 17.8057,
    "familyId": "ural1272"
   },
+  "luli1238": {
+   "name": "Lyuli",
+   "level": "dialect",
+   "macroarea": "Eurasia",
+   "latitude": 38.8213,
+   "longitude": 68.5549,
+   "familyId": "indo1319",
+   "parentLanguageId": "taji1245"
+  },
   "luok1236": {
    "name": "Luo (Kenya and Tanzania)",
    "level": "language",
@@ -5623,6 +5757,15 @@
    "longitude": 77.5317,
    "familyId": "indo1319"
   },
+  "majh1252": {
+   "name": "Majhi (Panjabi)",
+   "level": "dialect",
+   "macroarea": "Eurasia",
+   "latitude": 30.0368,
+   "longitude": 75.6702,
+   "familyId": "indo1319",
+   "parentLanguageId": "panj1256"
+  },
   "mala1464": {
    "name": "Malayalam",
    "level": "language",
@@ -5646,6 +5789,15 @@
    "latitude": 2.188087,
    "longitude": 102.262059,
    "familyId": "indo1319"
+  },
+  "mall1248": {
+   "name": "Mallorquí",
+   "level": "dialect",
+   "macroarea": "Eurasia",
+   "latitude": 41.453,
+   "longitude": 1.569,
+   "familyId": "indo1319",
+   "parentLanguageId": "stan1289"
   },
   "malt1238": {
    "name": "Maltese Sign Language",
@@ -5765,6 +5917,15 @@
    "latitude": 17.9344,
    "longitude": 76.6665,
    "familyId": "indo1319"
+  },
+  "mart1259": {
+   "name": "Martinique Creole French",
+   "level": "dialect",
+   "macroarea": "North America",
+   "latitude": 14.6369,
+   "longitude": -61.0194,
+   "familyId": "indo1319",
+   "parentLanguageId": "guad1242"
   },
   "marw1260": {
    "name": "Marwari (India)",
@@ -5989,6 +6150,15 @@
    "longitude": 17.048,
    "familyId": "sign1238"
   },
+  "nanc1254": {
+   "name": "Nanchang",
+   "level": "dialect",
+   "macroarea": "Eurasia",
+   "latitude": 28.706609,
+   "longitude": 115.857468,
+   "familyId": "sino1245",
+   "parentLanguageId": "ganc1239"
+  },
   "natu1246": {
    "name": "Natügu",
    "level": "language",
@@ -6181,6 +6351,24 @@
    "latitude": 34.1709,
    "longitude": 36.0468,
    "familyId": "afro1255"
+  },
+  "nort3283": {
+   "name": "Northeastern Mandarin",
+   "level": "dialect",
+   "macroarea": "Eurasia",
+   "latitude": 40.0209,
+   "longitude": 116.228,
+   "familyId": "sino1245",
+   "parentLanguageId": "mand1415"
+  },
+  "nort3299": {
+   "name": "Northern English",
+   "level": "dialect",
+   "macroarea": "Eurasia",
+   "latitude": 53,
+   "longitude": -1,
+   "familyId": "indo1319",
+   "parentLanguageId": "stan1293"
   },
   "norw1258": {
    "name": "Norwegian",
@@ -6641,6 +6829,15 @@
    "longitude": 76.0127,
    "familyId": "sino1245"
   },
+  "puri1263": {
+   "name": "Purik",
+   "level": "dialect",
+   "macroarea": "Eurasia",
+   "latitude": 34.3386,
+   "longitude": 76.0127,
+   "familyId": "sino1245",
+   "parentLanguageId": "puri1258"
+  },
   "queb1247": {
    "name": "Québécois",
    "level": "dialect",
@@ -6835,6 +7032,15 @@
    "longitude": -63.2466,
    "familyId": "quec1387"
   },
+  "sant1460": {
+   "name": "Santiago del Estero",
+   "level": "dialect",
+   "macroarea": "South America",
+   "latitude": -27.821,
+   "longitude": -63.2466,
+   "familyId": "quec1387",
+   "parentLanguageId": "sant1432"
+  },
   "sapo1251": {
    "name": "Sapo",
    "level": "language",
@@ -6971,6 +7177,15 @@
    "name": "Sign Language",
    "level": "family",
    "macroarea": "Africa;Australia;Eurasia;North America;Papunesia;South America"
+  },
+  "siju1237": {
+   "name": "Si Junjung",
+   "level": "dialect",
+   "macroarea": "Papunesia",
+   "latitude": -0.896,
+   "longitude": 100.44,
+   "familyId": "aust1307",
+   "parentLanguageId": "mina1268"
   },
   "sile1253": {
    "name": "Silesian",
@@ -7162,6 +7377,15 @@
    "longitude": -97.7974,
    "familyId": "otom1299"
   },
+  "sout3123": {
+   "name": "South Levantine Arabic",
+   "level": "dialect",
+   "macroarea": "Eurasia",
+   "latitude": 31.5601,
+   "longitude": 38.0837,
+   "familyId": "afro1255",
+   "parentLanguageId": "nort3139"
+  },
   "span1263": {
    "name": "Spanish Sign Language",
    "level": "language",
@@ -7243,15 +7467,6 @@
    "longitude": 24,
    "familyId": "indo1319",
    "parentLanguageId": "latv1249"
-  },
-  "stin1234": {
-   "name": "Bahasa Indonesia",
-   "level": "dialect",
-   "macroarea": "Papunesia",
-   "latitude": -7.33458,
-   "longitude": 109.716,
-   "familyId": "aust1307",
-   "parentLanguageId": "indo1316"
   },
   "subi1246": {
    "name": "Subiya",
@@ -7350,12 +7565,30 @@
    "longitude": -7.77879,
    "familyId": "afro1255"
   },
+  "taih1244": {
+   "name": "Taihu",
+   "level": "dialect",
+   "macroarea": "Eurasia",
+   "latitude": 29.8621,
+   "longitude": 119.682,
+   "familyId": "sino1245",
+   "parentLanguageId": "wuch1236"
+  },
   "taik1256": {
    "name": "Tai-Kadai",
    "level": "family",
    "macroarea": "Eurasia",
    "latitude": 21.870315182800983,
    "longitude": 107.89775505385055
+  },
+  "taiz1238": {
+   "name": "Taizhou",
+   "level": "dialect",
+   "macroarea": "Eurasia",
+   "latitude": 29.8621,
+   "longitude": 119.682,
+   "familyId": "sino1245",
+   "parentLanguageId": "wuch1236"
   },
   "taji1245": {
    "name": "Tajik",
@@ -7510,6 +7743,15 @@
    "longitude": 142.692,
    "familyId": "indo1319"
   },
+  "torr1263": {
+   "name": "Torres Strait Creole",
+   "level": "dialect",
+   "macroarea": "Australia",
+   "latitude": -11.066,
+   "longitude": 142.692,
+   "familyId": "indo1319",
+   "parentLanguageId": "torr1261"
+  },
   "torw1241": {
    "name": "Torwali",
    "level": "language",
@@ -7532,6 +7774,15 @@
    "macroarea": "North America",
    "latitude": 20.482810875000002,
    "longitude": -97.68213245833333
+  },
+  "tran1294": {
+   "name": "Transylvanian Saxon",
+   "level": "dialect",
+   "macroarea": "Eurasia",
+   "latitude": 49.6839,
+   "longitude": 6.14931,
+   "familyId": "indo1319",
+   "parentLanguageId": "luxe1241"
   },
   "trie1242": {
    "name": "Triestine",
@@ -7752,6 +8003,15 @@
    "longitude": -11.3262,
    "familyId": "mand1469"
   },
+  "vale1252": {
+   "name": "Valencià",
+   "level": "dialect",
+   "macroarea": "Eurasia",
+   "latitude": 41.453,
+   "longitude": 1.569,
+   "familyId": "indo1319",
+   "parentLanguageId": "stan1289"
+  },
   "velu1238": {
    "name": "Veluws",
    "level": "dialect",
@@ -7842,6 +8102,24 @@
    "longitude": -97.9486,
    "familyId": "toto1251"
   },
+  "west2343": {
+   "name": "Western Lombard",
+   "level": "dialect",
+   "macroarea": "Eurasia",
+   "latitude": 45.8817,
+   "longitude": 9.39509,
+   "familyId": "indo1319",
+   "parentLanguageId": "lomb1257"
+  },
+  "west2345": {
+   "name": "Western Campidanese",
+   "level": "dialect",
+   "macroarea": "Eurasia",
+   "latitude": 39.0566,
+   "longitude": 9.03935,
+   "familyId": "indo1319",
+   "parentLanguageId": "camp1261"
+  },
   "west2354": {
    "name": "Western Frisian",
    "level": "language",
@@ -7881,6 +8159,15 @@
    "latitude": -15.4281,
    "longitude": 167.807,
    "familyId": "aust1307"
+  },
+  "west2908": {
+   "name": "Westhoek",
+   "level": "dialect",
+   "macroarea": "Eurasia",
+   "latitude": 51.0754,
+   "longitude": 3.11345,
+   "familyId": "indo1319",
+   "parentLanguageId": "vlaa1240"
   },
   "wuch1236": {
    "name": "Wu Chinese",

@@ -1300,7 +1300,7 @@
     "primary_language": {
       "standards": {
         "iso639_3": "wuu",
-        "glottocode": "wuch1236",
+        "glottocode": "taih1244",
         "bcp47": "wuu-CN"
       },
       "speaker_claim": null,
@@ -2021,7 +2021,7 @@
     "primary_language": {
       "standards": {
         "iso639_3": "gan",
-        "glottocode": "ganc1239",
+        "glottocode": "nanc1254",
         "bcp47": "gan"
       },
       "speaker_claim": null,
@@ -2210,7 +2210,7 @@
     "primary_language": {
       "standards": {
         "iso639_3": "lmo",
-        "glottocode": "lomb1257",
+        "glottocode": "west2343",
         "bcp47": "lmo"
       },
       "speaker_claim": null,
@@ -2942,7 +2942,7 @@
     "primary_language": {
       "standards": {
         "iso639_3": "prx",
-        "glottocode": "puri1258",
+        "glottocode": "puri1263",
         "bcp47": "prx"
       },
       "speaker_claim": null,
@@ -3028,7 +3028,7 @@
     "primary_language": {
       "standards": {
         "iso639_3": "wuu",
-        "glottocode": "wuch1236",
+        "glottocode": "taiz1238",
         "bcp47": "wuu-CN"
       },
       "speaker_claim": null,
@@ -3097,7 +3097,7 @@
     "primary_language": {
       "standards": {
         "iso639_3": "tgk",
-        "glottocode": "taji1245",
+        "glottocode": "luli1238",
         "bcp47": "tg"
       },
       "speaker_claim": null,
@@ -3275,7 +3275,7 @@
     "primary_language": {
       "standards": {
         "iso639_3": "tgk",
-        "glottocode": "taji1245",
+        "glottocode": "luli1238",
         "bcp47": "tg"
       },
       "speaker_claim": null,
@@ -4720,7 +4720,7 @@
     "primary_language": {
       "standards": {
         "iso639_3": "sna",
-        "glottocode": "shon1251",
+        "glottocode": "kara1480",
         "bcp47": "sn"
       },
       "speaker_claim": null,
@@ -5210,7 +5210,7 @@
       {
         "standards": {
           "iso639_3": "ind",
-          "glottocode": "stin1234",
+          "glottocode": "indo1316",
           "bcp47": "id"
         },
         "speaker_claim": null,
@@ -6273,7 +6273,7 @@
     "primary_language": {
       "standards": {
         "iso639_3": "pms",
-        "glottocode": "piem1238",
+        "glottocode": "high1267",
         "bcp47": "pms"
       },
       "speaker_claim": null,
@@ -6957,7 +6957,7 @@
     "primary_language": {
       "standards": {
         "iso639_3": "sjs",
-        "glottocode": "senh1238",
+        "glottocode": "keta1244",
         "bcp47": "sjs"
       },
       "speaker_claim": null,
@@ -8382,7 +8382,7 @@
     "primary_language": {
       "standards": {
         "iso639_3": "lmo",
-        "glottocode": "lomb1257",
+        "glottocode": "east2276",
         "bcp47": "lmo"
       },
       "speaker_claim": null,
@@ -8738,7 +8738,7 @@
     "primary_language": {
       "standards": {
         "iso639_3": "vls",
-        "glottocode": "vlaa1240",
+        "glottocode": "west2908",
         "bcp47": "vls"
       },
       "speaker_claim": null,
@@ -8896,7 +8896,7 @@
     "primary_language": {
       "standards": {
         "iso639_3": "lmo",
-        "glottocode": "lomb1257",
+        "glottocode": "east2276",
         "bcp47": "lmo"
       },
       "speaker_claim": null,
@@ -10763,7 +10763,7 @@
     "primary_language": {
       "standards": {
         "iso639_3": "qus",
-        "glottocode": "sant1432",
+        "glottocode": "sant1460",
         "bcp47": "qus"
       },
       "speaker_claim": null,
@@ -11356,7 +11356,7 @@
     "primary_language": {
       "standards": {
         "iso639_3": "min",
-        "glottocode": "mina1268",
+        "glottocode": "siju1237",
         "bcp47": "min"
       },
       "speaker_claim": null,
@@ -11507,7 +11507,7 @@
     "primary_language": {
       "standards": {
         "iso639_3": "tcs",
-        "glottocode": "torr1261",
+        "glottocode": "torr1263",
         "bcp47": "tcs"
       },
       "speaker_claim": null,
@@ -11804,7 +11804,7 @@
     "primary_language": {
       "standards": {
         "iso639_3": "cat",
-        "glottocode": "stan1289",
+        "glottocode": "vale1252",
         "bcp47": "ca-valencia"
       },
       "speaker_claim": null,
@@ -12930,7 +12930,7 @@
     "primary_language": {
       "standards": {
         "iso639_3": "min",
-        "glottocode": "mina1268",
+        "glottocode": "siju1237",
         "bcp47": "min"
       },
       "speaker_claim": null,
@@ -13718,7 +13718,7 @@
     "primary_language": {
       "standards": {
         "iso639_3": "rar",
-        "glottocode": "raro1241",
+        "glottocode": "atiu1237",
         "bcp47": "rar"
       },
       "speaker_claim": null,
@@ -13912,7 +13912,7 @@
     "primary_language": {
       "standards": {
         "iso639_3": "sro",
-        "glottocode": "camp1261",
+        "glottocode": "west2345",
         "bcp47": "sro"
       },
       "speaker_claim": null,
@@ -14645,7 +14645,7 @@
     "primary_language": {
       "standards": {
         "iso639_3": "pnb",
-        "glottocode": "west2386",
+        "glottocode": "majh1252",
         "bcp47": "pnb"
       },
       "speaker_claim": null,
@@ -15890,7 +15890,7 @@
     "primary_language": {
       "standards": {
         "iso639_3": "khz",
-        "glottocode": "keap1239",
+        "glottocode": "kalo1259",
         "bcp47": "khz"
       },
       "speaker_claim": null,
@@ -17322,7 +17322,7 @@
     "primary_language": {
       "standards": {
         "iso639_3": "hye",
-        "glottocode": "nucl1235",
+        "glottocode": "kara1459",
         "bcp47": "hy"
       },
       "speaker_claim": null,
@@ -20274,7 +20274,7 @@
     "primary_language": {
       "standards": {
         "iso639_3": "kry",
-        "glottocode": "kryt1240",
+        "glottocode": "dzhe1238",
         "bcp47": "kry"
       },
       "speaker_claim": null,
@@ -21738,7 +21738,7 @@
     "primary_language": {
       "standards": {
         "iso639_3": "kqo",
-        "glottocode": "east2414",
+        "glottocode": "kono1266",
         "bcp47": "kqo"
       },
       "speaker_claim": null,
@@ -23517,7 +23517,7 @@
     "primary_language": {
       "standards": {
         "iso639_3": "cod",
-        "glottocode": "coca1259",
+        "glottocode": "coca1260",
         "bcp47": "cod"
       },
       "speaker_claim": null,
@@ -25707,7 +25707,7 @@
     "primary_language": {
       "standards": {
         "iso639_3": "fra",
-        "glottocode": "stan1290",
+        "glottocode": "acad1238",
         "bcp47": "fr-CA"
       },
       "speaker_claim": null,
@@ -31803,7 +31803,7 @@
     "primary_language": {
       "standards": {
         "iso639_3": "deu",
-        "glottocode": "stan1295",
+        "glottocode": "tran1294",
         "bcp47": "de-RO"
       },
       "speaker_claim": null,
@@ -35526,7 +35526,7 @@
       {
         "standards": {
           "iso639_3": "ell",
-          "glottocode": "mode1248",
+          "glottocode": "apul1236",
           "bcp47": "el"
         },
         "speaker_claim": null,
@@ -36444,7 +36444,7 @@
     "primary_language": {
       "standards": {
         "iso639_3": "eng",
-        "glottocode": "stan1293",
+        "glottocode": "nort3299",
         "bcp47": "en-GB"
       },
       "speaker_claim": null,
@@ -36837,7 +36837,7 @@
     "primary_language": {
       "standards": {
         "iso639_3": "gcf",
-        "glottocode": "guad1242",
+        "glottocode": "mart1259",
         "bcp47": "gcf-MQ"
       },
       "speaker_claim": null,
@@ -39479,7 +39479,7 @@
     "primary_language": {
       "standards": {
         "iso639_3": "row",
-        "glottocode": "dela1251",
+        "glottocode": "dela1252",
         "bcp47": "row"
       },
       "speaker_claim": null,
@@ -50861,7 +50861,7 @@
     "primary_language": {
       "standards": {
         "iso639_3": "cat",
-        "glottocode": "stan1289",
+        "glottocode": "mall1248",
         "bcp47": "ca"
       },
       "speaker_claim": null,
@@ -50936,7 +50936,7 @@
     "primary_language": {
       "standards": {
         "iso639_3": "cat",
-        "glottocode": "stan1289",
+        "glottocode": "mall1248",
         "bcp47": "ca"
       },
       "speaker_claim": null,
@@ -51105,7 +51105,7 @@
     "primary_language": {
       "standards": {
         "iso639_3": "apc",
-        "glottocode": "nort3139",
+        "glottocode": "sout3123",
         "bcp47": "apc-PS"
       },
       "speaker_claim": null,
@@ -51762,7 +51762,7 @@
     "primary_language": {
       "standards": {
         "iso639_3": "deu",
-        "glottocode": "stan1295",
+        "glottocode": "hess1238",
         "bcp47": "de"
       },
       "speaker_claim": null,
@@ -52793,7 +52793,7 @@
     "primary_language": {
       "standards": {
         "iso639_3": "cmn",
-        "glottocode": "mand1415",
+        "glottocode": "nort3283",
         "bcp47": "cmn"
       },
       "speaker_claim": null,
@@ -53077,7 +53077,7 @@
     "primary_language": {
       "standards": {
         "iso639_3": "cmn",
-        "glottocode": "mand1415",
+        "glottocode": "nort3283",
         "bcp47": "cmn"
       },
       "speaker_claim": null,
@@ -53126,7 +53126,7 @@
     "primary_language": {
       "standards": {
         "iso639_3": "cmn",
-        "glottocode": "mand1415",
+        "glottocode": "nort3283",
         "bcp47": "cmn"
       },
       "speaker_claim": null,
@@ -54239,7 +54239,7 @@
     "primary_language": {
       "standards": {
         "iso639_3": "ind",
-        "glottocode": "stin1234",
+        "glottocode": "indo1316",
         "bcp47": "id"
       },
       "speaker_claim": null,
