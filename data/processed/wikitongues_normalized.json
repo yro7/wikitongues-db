@@ -62,7 +62,7 @@
         "bcp47": "aae"
       },
       "speaker_claim": null,
-      "wikitongues_classification": "Arbëreshë Albanian",
+      "wikitongues_classification": "Arbëresh",
       "wikitongues_lineage": null,
       "autonym": "Arbërisht"
     },
@@ -1703,8 +1703,8 @@
         "bcp47": "tru"
       },
       "speaker_claim": null,
-      "wikitongues_classification": "Neo-Aramaic",
-      "wikitongues_lineage": "Turoyo",
+      "wikitongues_classification": "Turoyo",
+      "wikitongues_lineage": "Neo-Aramaic",
       "autonym": "Ṭuroyo (Surayt / ܣܘܪܝܬ)"
     },
     "additional_languages": [],
@@ -2948,7 +2948,7 @@
       "speaker_claim": null,
       "wikitongues_classification": "Purgi",
       "wikitongues_lineage": null,
-      "autonym": "Purgi"
+      "autonym": "پُرگِی / པུ་རིག་སྐད།"
     },
     "additional_languages": [
       {
@@ -2960,7 +2960,7 @@
         "speaker_claim": null,
         "wikitongues_classification": "Shina",
         "wikitongues_lineage": null,
-        "autonym": "Shina"
+        "autonym": "شینا"
       }
     ],
     "speakers": [
@@ -3358,7 +3358,7 @@
       "speaker_claim": null,
       "wikitongues_classification": "Baghdadi Judeo-Arabic",
       "wikitongues_lineage": null,
-      "autonym": "ערבית יהודית עיראקית"
+      "autonym": "الحكي مالنا (El-haki malna)"
     },
     "additional_languages": [],
     "speakers": [
@@ -4011,8 +4011,8 @@
         "bcp47": "bfz"
       },
       "speaker_claim": null,
-      "wikitongues_classification": "Mahasuvi",
-      "wikitongues_lineage": null,
+      "wikitongues_classification": "Rohruri",
+      "wikitongues_lineage": "Mahasuvi",
       "autonym": "महासुवी / Mahasuvi"
     },
     "additional_languages": [],
@@ -4240,7 +4240,7 @@
       },
       "speaker_claim": null,
       "wikitongues_classification": "Karachay-Balkar",
-      "wikitongues_lineage": null,
+      "wikitongues_lineage": "Turkic",
       "autonym": "Къарачай-малкъар тил"
     },
     "additional_languages": [],
@@ -4410,7 +4410,7 @@
           "bcp47": "en-scotland"
         },
         "speaker_claim": null,
-        "wikitongues_classification": "English",
+        "wikitongues_classification": "Scottish English",
         "wikitongues_lineage": null,
         "autonym": "English"
       }
@@ -5455,7 +5455,7 @@
         "speaker_claim": null,
         "wikitongues_classification": "Nigerian Pidgin",
         "wikitongues_lineage": null,
-        "autonym": "Nigerian Pidgin"
+        "autonym": "Naijá"
       }
     ],
     "speakers": [
@@ -6057,7 +6057,7 @@
         "bcp47": "mgr"
       },
       "speaker_claim": null,
-      "wikitongues_classification": "(and singing!) Mambwe-Lungu",
+      "wikitongues_classification": "Mambwe-Lungu",
       "wikitongues_lineage": null,
       "autonym": "Chilungu"
     },
@@ -6132,7 +6132,7 @@
       "speaker_claim": null,
       "wikitongues_classification": "Ladino",
       "wikitongues_lineage": null,
-      "autonym": "Djudeo-Espanyol / Judeo-Spanish"
+      "autonym": "Djudeo-Espanyol"
     },
     "additional_languages": [],
     "speakers": [
@@ -6962,7 +6962,7 @@
       },
       "speaker_claim": null,
       "wikitongues_classification": "Shelha",
-      "wikitongues_lineage": null,
+      "wikitongues_lineage": "Berber",
       "autonym": "Tamazight n Senhaja de Srair"
     },
     "additional_languages": [],
@@ -7264,7 +7264,7 @@
       },
       "speaker_claim": null,
       "wikitongues_classification": "Luo",
-      "wikitongues_lineage": "Dholuo",
+      "wikitongues_lineage": null,
       "autonym": "Dholuo"
     },
     "additional_languages": [],
@@ -7635,7 +7635,7 @@
       },
       "speaker_claim": null,
       "wikitongues_classification": "Gallo",
-      "wikitongues_lineage": null,
+      "wikitongues_lineage": "Romance",
       "autonym": "Galo"
     },
     "additional_languages": [],
@@ -9041,7 +9041,7 @@
         "bcp47": "urf"
       },
       "speaker_claim": null,
-      "wikitongues_classification": "Uradhi",
+      "wikitongues_classification": "Injinoo Ikya",
       "wikitongues_lineage": null,
       "autonym": "Injinoo Ikya"
     },
@@ -9253,7 +9253,7 @@
       },
       "speaker_claim": null,
       "wikitongues_classification": "Bahau",
-      "wikitongues_lineage": null,
+      "wikitongues_lineage": "Austronesian",
       "autonym": "Bahau"
     },
     "additional_languages": [],
@@ -9700,7 +9700,7 @@
       },
       "speaker_claim": null,
       "wikitongues_classification": "Minangkabau",
-      "wikitongues_lineage": "Minangkabau",
+      "wikitongues_lineage": null,
       "autonym": "Baso Minangkabau"
     },
     "additional_languages": [],
@@ -13783,7 +13783,7 @@
       },
       "speaker_claim": null,
       "wikitongues_classification": "Jamaican Creole English",
-      "wikitongues_lineage": "Jamaican \"Patois\"",
+      "wikitongues_lineage": null,
       "autonym": "Patwa"
     },
     "additional_languages": [],
@@ -14357,7 +14357,7 @@
       "speaker_claim": null,
       "wikitongues_classification": "Latvian Sign Language",
       "wikitongues_lineage": null,
-      "autonym": "Latviešu zīmju valoda (LSL)"
+      "autonym": "Latviešu zīmju valoda (LZV)"
     },
     "additional_languages": [],
     "speakers": [
@@ -18990,7 +18990,7 @@
         "speaker_claim": null,
         "wikitongues_classification": "Piedmontese",
         "wikitongues_lineage": null,
-        "autonym": "Piemontese"
+        "autonym": "piemontèis"
       }
     ],
     "speakers": [
@@ -19440,7 +19440,7 @@
       "speaker_claim": null,
       "wikitongues_classification": "Dunan",
       "wikitongues_lineage": null,
-      "autonym": "ドゥナン言語 (Dunan)"
+      "autonym": "ドゥナンムヌイ"
     },
     "additional_languages": [
       {
@@ -21341,7 +21341,7 @@
         "speaker_claim": null,
         "wikitongues_classification": "Kharia",
         "wikitongues_lineage": null,
-        "autonym": "Kharia"
+        "autonym": "खड़िया"
       },
       {
         "standards": {
@@ -21352,7 +21352,7 @@
         "speaker_claim": null,
         "wikitongues_classification": "Sambalpuri",
         "wikitongues_lineage": null,
-        "autonym": "Sambalpuri"
+        "autonym": "ସମ୍ବଲପୁରୀ"
       }
     ],
     "speakers": [
@@ -23867,7 +23867,7 @@
       "speaker_claim": null,
       "wikitongues_classification": "French",
       "wikitongues_lineage": null,
-      "autonym": "Français canadien"
+      "autonym": "français"
     },
     "additional_languages": [
       {
@@ -23886,7 +23886,7 @@
       {
         "name": "Bryan",
         "role": "native",
-        "origin": "Canada"
+        "origin": "Belgium"
       }
     ],
     "provenance": {
@@ -25455,7 +25455,7 @@
       },
       "speaker_claim": null,
       "wikitongues_classification": "Kouri-Vini",
-      "wikitongues_lineage": "Louisiana Creole",
+      "wikitongues_lineage": null,
       "autonym": "Kouri-Vini"
     },
     "additional_languages": [],
@@ -27963,7 +27963,7 @@
       "speaker_claim": null,
       "wikitongues_classification": "English",
       "wikitongues_lineage": null,
-      "autonym": "Scottish English"
+      "autonym": "English"
     },
     "additional_languages": [],
     "speakers": [
@@ -28254,7 +28254,7 @@
       "speaker_claim": null,
       "wikitongues_classification": "Portuguese",
       "wikitongues_lineage": null,
-      "autonym": "Português brasileiro"
+      "autonym": "Português"
     },
     "additional_languages": [],
     "speakers": [
@@ -34985,7 +34985,7 @@
       "speaker_claim": null,
       "wikitongues_classification": "Chavacano",
       "wikitongues_lineage": null,
-      "autonym": "Chavacano de Zamboanga"
+      "autonym": "Chavacano"
     },
     "additional_languages": [
       {
@@ -35189,7 +35189,7 @@
       "speaker_claim": null,
       "wikitongues_classification": "Tem",
       "wikitongues_lineage": null,
-      "autonym": "Kotokoli"
+      "autonym": "Tem"
     },
     "additional_languages": [],
     "speakers": [
@@ -44076,7 +44076,7 @@
       "speaker_claim": null,
       "wikitongues_classification": "Argentinian Sign Language",
       "wikitongues_lineage": null,
-      "autonym": "LSA"
+      "autonym": "Lengua de Señas Argentina (LSA)"
     },
     "additional_languages": [],
     "speakers": [
@@ -46161,7 +46161,7 @@
       "speaker_claim": null,
       "wikitongues_classification": "Shetlandic",
       "wikitongues_lineage": null,
-      "autonym": "Scots"
+      "autonym": "Shaetlan"
     },
     "additional_languages": [],
     "speakers": [
@@ -46968,7 +46968,7 @@
       "speaker_claim": null,
       "wikitongues_classification": "Konkani",
       "wikitongues_lineage": null,
-      "autonym": "amchigele"
+      "autonym": "कोंकणी"
     },
     "additional_languages": [],
     "speakers": [
@@ -52940,7 +52940,7 @@
         "bcp47": "quc"
       },
       "speaker_claim": null,
-      "wikitongues_classification": "K'iche'",
+      "wikitongues_classification": "K'iche",
       "wikitongues_lineage": null,
       "autonym": "Qatzijob'al"
     },
@@ -52987,7 +52987,7 @@
         "bcp47": "quc"
       },
       "speaker_claim": null,
-      "wikitongues_classification": "K'iche'",
+      "wikitongues_classification": "K'iche",
       "wikitongues_lineage": null,
       "autonym": "Qatzijob'al"
     },
@@ -53034,7 +53034,7 @@
         "bcp47": "quc"
       },
       "speaker_claim": null,
-      "wikitongues_classification": "K'iche'",
+      "wikitongues_classification": "K'iche",
       "wikitongues_lineage": null,
       "autonym": "Qatzijob'al"
     },
@@ -53083,7 +53083,7 @@
       "speaker_claim": null,
       "wikitongues_classification": "Mandarin",
       "wikitongues_lineage": null,
-      "autonym": "普通话"
+      "autonym": "东北话"
     },
     "additional_languages": [],
     "speakers": [
@@ -53132,7 +53132,7 @@
       "speaker_claim": null,
       "wikitongues_classification": "Mandarin",
       "wikitongues_lineage": null,
-      "autonym": "普通话"
+      "autonym": "东北话"
     },
     "additional_languages": [],
     "speakers": [
