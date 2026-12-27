@@ -247,7 +247,7 @@ export const MACROLANGUAGE_EXPANSIONS: Record<string, string[]> = {
   fas: ['fas', 'pes', 'prs'],
   nor: ['nor', 'nob', 'nno'],
   kur: ['kur', 'kmr', 'ckb', 'sdh'],
-  ber: ['ber', 'kab', 'shi', 'rif', 'tzm', 'thv', 'zen'],
+  ber: ['ber', 'kab', 'shi', 'rif', 'tzm', 'thv', 'zen', 'taq', 'sjs'],
   ara: [
     'ara', 'ary', 'arz', 'apc', 'acm', 'ayl', 'aao', 'abh', 'abv', 'acw',
     'acx', 'ade', 'aeb', 'aec', 'afb', 'ajp', 'apd', 'arq', 'ars', 'auz',
@@ -257,7 +257,7 @@ export const MACROLANGUAGE_EXPANSIONS: Record<string, string[]> = {
   hbs: ['hbs', 'bos', 'hrv', 'srp', 'cnr'],
   zho: ['zho', 'cmn', 'yue', 'wuu', 'nan', 'hak', 'gan', 'czo', 'cjy', 'hsn'],
   pus: ['pus', 'pbu', 'pbt', 'pst'],
-  que: ['que', 'quz', 'qvc', 'qwh', 'qub'],
+  que: ['que', 'quz', 'quh', 'qus', 'qvc', 'qwh', 'qub'],
   aym: ['aym', 'ayr', 'ayc'],
   grn: ['grn', 'gug', 'gnw', 'gui', 'gun'],
   msa: ['msa', 'zlm', 'ind', 'min'],
