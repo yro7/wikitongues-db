@@ -18,7 +18,7 @@ Explore the DB in [Panglotive](https://panglotive.com/en/blog/wikitongues/)'s bl
 However, existing metadata across YouTube and Commons is heterogeneous, with free-text descriptions, unstructured notes, and no unified linguistic index.
 
 **`wikitongues-db`** bridges this gap by providing:
-1. **A curated, deterministic dataset**: 913 normalized records covering 490 individual ISO languages, including additional recorded languages, with structured speaker roles, geographic provenance, licensing, and transcript status.
+1. **A curated, deterministic dataset**: 914 normalized records covering 496 individual ISO languages, including additional recorded languages, with structured speaker roles, geographic provenance, licensing, and transcript status.
 2. **Tri-ontological classification**: every language carries its **SIL ISO 639-3** code, its **Glottolog** node (language *or dialect*) and its **BCP 47** tag, each recorded independently according to its own authority's logic and resolved at load time against the bundled reference tables (see [CLASSIFICATION_RULES.md](CLASSIFICATION_RULES.md)). A record that does not resolve does not load.
 3. **Multi-faceted resolution**: Instant matching by ISO code, BCP 47 tag, Glottocode (a language node also matches its dialect nodes), ISO / Glottolog names, Wikitongues' own label (`Sorani`, `Gascon`, `Biscayan`), multilingual common name (e.g. `russe`, `espagnol`), or native script autonym (`Qhichwa`, `Asụsụ Igbo`, `Русский`).
 4. **Rich content types**: Covers oral histories (87.8%), spontaneous conversations (4.3%), sign languages (2.5%), readings/songs (1.6%), language lessons, channel updates, and fellowship documentaries.
@@ -87,17 +87,17 @@ lang.iso639_3; lang.glottocode; lang.bcp47; lang.name; // short accessors
 
 | Metric | Value |
 | :--- | :--- |
-| **Total Curated Videos** | `913` |
-| **Unique Primary ISO 639-3 Languages** | `471` |
-| **Unique ISO Languages, Including Additional Languages** | `491` |
-| **Unique Primary Glottolog Nodes** | `509` (`69` dialect nodes across `100` recordings) |
-| **Unique BCP 47 Language Tags** | `527` |
-| **Fully Classified Language Entries (ISO + Glottolog + BCP 47)** | `1,095 / 1,095` (100%, enforced at load time) |
-| **Primary Autonym Fields Populated** | `913 / 913` |
-| **Primary Wikitongues Lineage Labels** | `88` |
-| **Identified Recorders** | `504 / 913` (55.2%) |
+| **Total Curated Videos** | `914` |
+| **Unique Primary ISO 639-3 Languages** | `473` |
+| **Unique ISO Languages, Including Additional Languages** | `496` |
+| **Unique Primary Glottolog Nodes** | `530` (`103` dialect nodes across `139` recordings) |
+| **Unique BCP 47 Language Tags** | `529` |
+| **Fully Classified Language Entries (ISO + Glottolog + BCP 47)** | `1,101 / 1,101` (100%, enforced at load time) |
+| **Primary Autonym Fields Populated** | `914 / 914` |
+| **Primary Wikitongues Lineage Labels** | `89` |
+| **Identified Recorders** | `505 / 914` (55.3%) |
 | **Recordings with Embedded Transcripts / Translations** | `69` |
-| **Total Archival Duration** | `63h 10m 11s` (`227,411` seconds) |
+| **Total Archival Duration** | `63h 39m 23s` (`229,163` seconds) |
 | **Videos with Subtitles / Captions** | `284` |
 | **Runtime Dependencies** | `0` |
 
@@ -122,7 +122,7 @@ pnpm add wikitongues-db
 ```typescript
 import { WikitonguesDB } from 'wikitongues-db';
 
-// Hydrates and indexes 913 curated recordings (throws HydrationError on an invalid record)
+// Hydrates and indexes 914 curated recordings (throws HydrationError on an invalid record)
 const db = new WikitonguesDB();
 
 // 1. Smart Language Search (ISO 639-3, BCP 47, Glottolog, ISO / Glottolog / Wikitongues names, aliases, autonyms)
@@ -197,7 +197,7 @@ import dataset from 'wikitongues-db/data';
 // or: import { dataset } from 'wikitongues-db';
 
 console.log(`Loaded ${dataset.length} normalized records directly`);
-// dataset[0].primary_language.standards → { iso639_3: 'quz', glottocode: 'cusc1236', bcp47: 'quz' }
+// dataset[0].primary_language.standards → { iso639_3: 'quh', glottocode: 'sout2991', bcp47: 'quh' }
 ```
 
 The raw dataset holds only the anchor keys; use `WikitonguesDB` (or `ReferenceHydrator`) to resolve them into names, levels and subtags.
