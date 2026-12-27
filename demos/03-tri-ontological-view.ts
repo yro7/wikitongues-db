@@ -17,7 +17,7 @@ const ids = process.argv.length > 2
       'FiBkz0nnhtk', // Speaker from Brazil, but the title just says "Portuguese" → language node, no region
       'PeZHJcQYt3c', // Jèrriais — carries Wikitongues' lineage "Norman Romance"
       'mygnGGT679A', // Valencian — a registered IANA variant instead of a region
-      'nXBPa_wb3dM', // Cusco Quechua — individual code quz, never the macrolanguage que
+      'nXBPa_wb3dM', // South Bolivian Quechua — individual code quh, never the macrolanguage que
       'mORCaQbggIo', // Sorani — three different names for one recording
     ];
 
