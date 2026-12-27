@@ -15,11 +15,14 @@ import {
   parseGlottologCsv,
   parseIanaRegistry,
   glottologIsoCode,
+  splitCsvLine,
+  GLOTTOLOG_CSV_PATH,
   GlottologRow,
   IanaRegistry,
 } from '../../shared/reference_parsers';
 import { generateReferenceTables, OUTPUT_PATH as REFERENCE_JSON_PATH } from '../scripts/build_reference';
 import { EXCLUDED_VIDEO_IDS } from '../lib/exclusions';
+import { isDocumentedOntologyDivergence } from '../lib/ontology_divergences';
 import { Iso639_3Entry } from '../../src/types';
 
 describe('Dataset Integrity & Strict Linguistic Validation', () => {
@@ -35,6 +38,7 @@ describe('Dataset Integrity & Strict Linguistic Validation', () => {
 
   let iso: Map<string, Iso639_3Entry>;
   let glottolog: Map<string, GlottologRow>;
+  let glottologCountries: Map<string, string[]>;
   let iana: IanaRegistry;
   let rawRecords: Array<{ video_id: string; title: string; description: string; tags: string[] }>;
 
@@ -61,6 +65,16 @@ describe('Dataset Integrity & Strict Linguistic Validation', () => {
   beforeAll(() => {
     iso = parseIsoTable();
     glottolog = parseGlottologCsv();
+    glottologCountries = new Map();
+    const glottoLines = fs.readFileSync(GLOTTOLOG_CSV_PATH, 'utf-8').split('\n');
+    const glottoHdr = splitCsvLine(glottoLines[0].trim());
+    const cId = glottoHdr.indexOf('ID');
+    const cCountries = glottoHdr.indexOf('Countries');
+    for (let i = 1; i < glottoLines.length; i++) {
+      if (!glottoLines[i].trim()) continue;
+      const p = splitCsvLine(glottoLines[i].trim());
+      glottologCountries.set(p[cId], (p[cCountries] || '').split(';').filter(Boolean));
+    }
     iana = parseIanaRegistry();
     rawRecords = fs
       .readFileSync(rawJsonlPath, 'utf-8')
@@ -182,11 +196,8 @@ describe('Dataset Integrity & Strict Linguistic Validation', () => {
     const mismatches: Array<{ id: string; role: Role; iso: string; glottocode: string; expectedIso: string }> = [];
     eachLanguage((lang, item, role) => {
       const expected = glottoIso(lang.standards.glottocode);
-      // Keep the exact Judeo-Shirazi/Judeo-Persian correspondence; unrelated
-      // nodes and additional-language blocks must still be checked.
-      if (item.id === '7cMIidnH7xY' && lang.standards.iso639_3 === 'jpr' &&
-          lang.standards.glottocode === 'jude1270' && expected === 'fay') return;
       if (expected && expected !== lang.standards.iso639_3) {
+        if (isDocumentedOntologyDivergence(lang.standards.iso639_3, lang.standards.glottocode, expected)) return;
         mismatches.push({ id: item.id, role, iso: lang.standards.iso639_3, glottocode: lang.standards.glottocode, expectedIso: expected });
       }
     });
@@ -205,22 +216,43 @@ describe('Dataset Integrity & Strict Linguistic Validation', () => {
     ['kund1259', ['kundagannada']],
     ['jewi1241', ['judeo malayalam']],
     ['huab1238', ['central plains mandarin']],
+    ['luli1238', ['mugat']],
+    ['norm1245', ['norman']],
+    ['siju1237', ['sijunjung']],
+    ['yugu1249', ['yugambeh']],
+    ['kara1459', ['artsakh', 'karabakh']],
+    ['mart1259', ['martinique creole']],
+    ['sout3123', ['palestinian arabic']],
+    ['nort3283', ['dongbei']],
+    ['east2276', ['bresciano']],
+    ['vale1252', ['valencian']],
+    ['high1267', ['high piedmontese']],
+    ['dzhe1238', ['jek']],
+    ['west2345', ['occidental campidanese']],
   ]);
 
-  it('should only assign a dialect node when the variety is named by Wikitongues (§4.2 Attested-Specificity)', () => {
+  it('should only assign a dialect node when the variety is named in Wikitongues title, description, or speaker_claim — never tags (§4.2 Attested-Specificity)', () => {
     const unattested: Array<{ id: string; role: Role; glottocode: string; dialect: string; title: string }> = [];
     eachLanguage((lang, item, role) => {
       const row = glottolog.get(lang.standards.glottocode);
       if (!row || row.level !== 'dialect') return;
 
-      // A dialect node whose parent language carries a different ISO code is the highest Glottolog
-      // node for this ISO code: it is the "language root" in the sense of §4.2, not a refinement.
+      // A dialect node whose own ISO matches `standards.iso639_3` while its parent carries a
+      // different ISO code (e.g. norw1259/nob under norw1258/nor, jerr1238/nrf under stan1290/fra)
+      // is the highest Glottolog node for that ISO code — not a dialect refinement.
       const parent = row.parentLanguageId ? glottolog.get(row.parentLanguageId) : undefined;
-      if (parent && glottologIsoCode(parent, glottolog) !== lang.standards.iso639_3) return;
+      if (
+        row.iso639_3 === lang.standards.iso639_3 &&
+        parent &&
+        glottologIsoCode(parent, glottolog) !== lang.standards.iso639_3
+      ) {
+        return;
+      }
 
       const raw = rawRecords.find((record) => record.video_id === item.id)!;
-      const evidence = new Set(tokens(`${raw.title} ${raw.description} ${raw.tags.join(' ')} ${lang.speaker_claim ?? ''}`));
-      const nameTokens = tokens(row.name).filter((t) => !GLOTTO_GENERIC_TOKENS.has(t));
+      const evidence = new Set(tokens(`${raw.title} ${raw.description} ${lang.speaker_claim ?? ''}`));
+      const cleanName = row.name.replace(/\([^)]*\)/g, ' ');
+      const nameTokens = tokens(cleanName).filter((t) => !GLOTTO_GENERIC_TOKENS.has(t));
       const aliasTokens = DIALECT_NAME_ALIASES.get(row.code) ?? [];
       const matchesName = nameTokens.length > 0 && nameTokens.every((t) => evidence.has(t));
       const matchesAlias = aliasTokens.some((alias) => tokens(alias).every((token) => evidence.has(token)));
@@ -308,30 +340,88 @@ describe('Dataset Integrity & Strict Linguistic Validation', () => {
     expect(violations).toEqual([]);
   });
 
+  it('should not attach a redundant single-country region subtag to a single-country language (§4.3.2)', () => {
+    const violations: Array<{ id: string; role: Role; bcp47: string; countries: string[] }> = [];
+    eachLanguage((lang, item, role) => {
+      const region = lang.standards.bcp47.split('-').slice(1).find((p) => /^[A-Z]{2}$/.test(p));
+      if (!region) return;
+      const row = glottolog.get(lang.standards.glottocode);
+      if (!row) return;
+      const langNode = row.level === 'dialect' && row.parentLanguageId ? row.parentLanguageId : row.code;
+      const countries = glottologCountries.get(langNode) ?? [];
+      if (countries.length === 1 && countries[0] === region) {
+        violations.push({ id: item.id, role, bcp47: lang.standards.bcp47, countries });
+      }
+    });
+    expect(violations).toEqual([]);
+  });
+
+  it('should prefer registered IANA dialect variants over bare or region-tagged BCP-47 codes (§4.3.4)', () => {
+    const REQUIRED_VARIANTS: Array<{ iso: string; labelPattern: RegExp; variant: string }> = [
+      { iso: 'cat', labelPattern: /\bvalencian\b/i, variant: 'valencia' },
+      { iso: 'oci', labelPattern: /\b(aranese|aranes)\b/i, variant: 'aranes' },
+      { iso: 'oci', labelPattern: /\b(nissart|nicard)\b/i, variant: 'nicard' },
+      { iso: 'oci', labelPattern: /\bgascon\b/i, variant: 'gascon' },
+      { iso: 'oci', labelPattern: /\bprovencal\b/i, variant: 'provenc' },
+      { iso: 'slv', labelPattern: /\bresian\b/i, variant: 'rozaj' },
+      { iso: 'eng', labelPattern: /\bscottish english\b/i, variant: 'scotland' },
+      { iso: 'fra', labelPattern: /\bgallo\b/i, variant: 'gallo' },
+    ];
+    const violations: Array<{ id: string; role: Role; bcp47: string; expectedVariant: string }> = [];
+    eachLanguage((lang, item, role) => {
+      const normCls = normalizeText(lang.wikitongues_classification);
+      for (const rule of REQUIRED_VARIANTS) {
+        if (lang.standards.iso639_3 === rule.iso && rule.labelPattern.test(normCls)) {
+          const parts = lang.standards.bcp47.toLowerCase().split('-').slice(1);
+          if (!parts.includes(rule.variant)) {
+            violations.push({ id: item.id, role, bcp47: lang.standards.bcp47, expectedVariant: rule.variant });
+          }
+        }
+      }
+    });
+    expect(violations).toEqual([]);
+  });
+
   // -------------------------------------------------------------------------
   // §4.4 Labels
   // -------------------------------------------------------------------------
 
-  it('should carry a Wikitongues classification that is a label, not a code (§4.4)', () => {
+  it('should carry a Wikitongues classification that is a clean editorial label, not a code or verb phrase (§4.4)', () => {
     const violations: Array<{ id: string; role: Role; classification: string }> = [];
     eachLanguage((lang, item, role) => {
       const c = lang.wikitongues_classification;
       const raw = rawRecords.find((record) => record.video_id === item.id)!;
       const unverifiedPipe = c.includes('|') && ![raw.title, raw.description, ...raw.tags].some((source) => source.includes(c));
-      if (/^[a-z]{2,3}(-|$)/.test(c) || unverifiedPipe || /\s\||\|\s/.test(c) || c.toLowerCase().includes('wikitongues')) {
+      if (
+        /^[a-z]{2,3}(-|$)/.test(c) ||
+        unverifiedPipe ||
+        /\s\||\|\s/.test(c) ||
+        c.toLowerCase().includes('wikitongues') ||
+        /^\(and\s/i.test(c) ||
+        /!/.test(c)
+      ) {
         violations.push({ id: item.id, role, classification: c });
       }
     });
     expect(violations).toEqual([]);
   });
 
-  it('should keep lineage free of pipes, sentinels and country names (§4.4)', () => {
-    const violations: Array<{ id: string; lineage: string }> = [];
+  it('should keep lineage free of pipes, sentinels, country names, quotes and self-synonyms (§4.4)', () => {
+    const violations: Array<{ id: string; lineage: string; reason: string }> = [];
     const countries = new Set(dataset.map((d) => normalizeText(d.provenance?.country_name ?? '')).filter(Boolean));
     eachLanguage((lang, item) => {
       const l = lang.wikitongues_lineage;
       if (!l) return;
-      if (l.includes('|') || /wikitongues/i.test(l) || countries.has(normalizeText(l))) violations.push({ id: item.id, lineage: l });
+      const normL = normalizeText(l);
+      if (l.includes('|')) violations.push({ id: item.id, lineage: l, reason: 'pipe' });
+      else if (/wikitongues/i.test(l)) violations.push({ id: item.id, lineage: l, reason: 'sentinel' });
+      else if (/"/.test(l)) violations.push({ id: item.id, lineage: l, reason: 'quotes' });
+      else if (countries.has(normL)) violations.push({ id: item.id, lineage: l, reason: 'country' });
+      else if (normL === normalizeText(lang.wikitongues_classification)) {
+        violations.push({ id: item.id, lineage: l, reason: 'equals wikitongues_classification' });
+      } else if (normL === normalizeText(lang.autonym)) {
+        violations.push({ id: item.id, lineage: l, reason: 'equals autonym' });
+      }
     });
     expect(violations).toEqual([]);
   });
@@ -495,8 +585,10 @@ describe('Dataset Integrity & Strict Linguistic Validation', () => {
 
     const dbInstance = new cjsModule.WikitonguesDB();
     expect(dbInstance.length).toBe(EXPECTED_RECORDS);
-    expect(dbInstance.get('nXBPa_wb3dM')?.primaryLanguage.iso639_3).toBe('quz');
+    expect(dbInstance.get('nXBPa_wb3dM')?.primaryLanguage.iso639_3).toBe('quh');
     expect(dbInstance.get('qpfxFvpLAJ8')?.primaryLanguage.standards.glottolog.name).toBe('Brazilian Portuguese');
+    expect(dbInstance.get('mygnGGT679A')?.primaryLanguage.standards.glottolog.code).toBe('vale1252');
+    expect(dbInstance.get('lstcnY-UXbs')?.primaryLanguage.wikitonguesClassification).toBe('Arbëresh');
     expect(dbInstance.findByLanguage('russe').length).toBeGreaterThan(0);
   });
 });
