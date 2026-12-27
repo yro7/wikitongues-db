@@ -9998,6 +9998,9 @@
    "419": {
     "description": "Latin America and the Caribbean"
    },
+   "011": {
+    "description": "Western Africa"
+   },
    "ao": {
     "description": "Angola"
    },
@@ -10019,26 +10022,14 @@
    "cn": {
     "description": "China"
    },
-   "es": {
-    "description": "Spain"
-   },
    "fr": {
     "description": "France"
    },
    "gb": {
     "description": "United Kingdom"
    },
-   "gr": {
-    "description": "Greece"
-   },
    "hk": {
     "description": "Hong Kong"
-   },
-   "id": {
-    "description": "Indonesia"
-   },
-   "it": {
-    "description": "Italy"
    },
    "lb": {
     "description": "Lebanon"
@@ -10103,6 +10094,18 @@
     "description": "The Huế (province Thừa Thiên) variant of Vietnamese",
     "prefixes": [
      "vi"
+    ]
+   },
+   "nicard": {
+    "description": "Niçard",
+    "prefixes": [
+     "oc"
+    ]
+   },
+   "scotland": {
+    "description": "Scottish Standard English",
+    "prefixes": [
+     "en"
     ]
    },
    "valencia": {

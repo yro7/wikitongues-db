@@ -1301,7 +1301,7 @@
       "standards": {
         "iso639_3": "wuu",
         "glottocode": "taih1244",
-        "bcp47": "wuu-CN"
+        "bcp47": "wuu"
       },
       "speaker_claim": null,
       "wikitongues_classification": "Changshu Wu",
@@ -1810,7 +1810,7 @@
       "standards": {
         "iso639_3": "nap",
         "glottocode": "neap1235",
-        "bcp47": "nap-IT"
+        "bcp47": "nap"
       },
       "speaker_claim": null,
       "wikitongues_classification": "Andriese",
@@ -3029,7 +3029,7 @@
       "standards": {
         "iso639_3": "wuu",
         "glottocode": "taiz1238",
-        "bcp47": "wuu-CN"
+        "bcp47": "wuu"
       },
       "speaker_claim": null,
       "wikitongues_classification": "Wenglingnese",
@@ -4407,7 +4407,7 @@
         "standards": {
           "iso639_3": "eng",
           "glottocode": "stan1293",
-          "bcp47": "en"
+          "bcp47": "en-scotland"
         },
         "speaker_claim": null,
         "wikitongues_classification": "English",
@@ -4564,7 +4564,7 @@
       "standards": {
         "iso639_3": "nds",
         "glottocode": "ostp1235",
-        "bcp47": "nds-BR"
+        "bcp47": "nds"
       },
       "speaker_claim": null,
       "wikitongues_classification": "Pomeranian",
@@ -5909,7 +5909,7 @@
       "standards": {
         "iso639_3": "wuu",
         "glottocode": "hang1257",
-        "bcp47": "wuu-CN"
+        "bcp47": "wuu"
       },
       "speaker_claim": null,
       "wikitongues_classification": "Hangzhou Chinese",
@@ -13147,7 +13147,7 @@
       "standards": {
         "iso639_3": "oci",
         "glottocode": "nica1249",
-        "bcp47": "oc-FR"
+        "bcp47": "oc-nicard"
       },
       "speaker_claim": null,
       "wikitongues_classification": "Nissart Occitan",
@@ -13293,7 +13293,7 @@
         "standards": {
           "iso639_3": "fra",
           "glottocode": "stan1290",
-          "bcp47": "fr"
+          "bcp47": "fr-011"
         },
         "speaker_claim": null,
         "wikitongues_classification": "West African French",
@@ -25148,7 +25148,7 @@
       "standards": {
         "iso639_3": "ast",
         "glottocode": "leon1250",
-        "bcp47": "ast-ES"
+        "bcp47": "ast"
       },
       "speaker_claim": null,
       "wikitongues_classification": "Leonese",
@@ -25573,7 +25573,7 @@
       "standards": {
         "iso639_3": "sun",
         "glottocode": "bant1285",
-        "bcp47": "su-ID"
+        "bcp47": "su"
       },
       "speaker_claim": null,
       "wikitongues_classification": "Bantenese",
@@ -27113,7 +27113,7 @@
       "standards": {
         "iso639_3": "nld",
         "glottocode": "brab1243",
-        "bcp47": "nl-NL"
+        "bcp47": "nl"
       },
       "speaker_claim": null,
       "wikitongues_classification": "Brabants",
@@ -28448,7 +28448,7 @@
       "standards": {
         "iso639_3": "cmn",
         "glottocode": "huab1238",
-        "bcp47": "cmn"
+        "bcp47": "cmn-CN"
       },
       "speaker_claim": null,
       "wikitongues_classification": "Henan Chinese",
@@ -33411,7 +33411,7 @@
       "standards": {
         "iso639_3": "bul",
         "glottocode": "poma1238",
-        "bcp47": "bg-GR"
+        "bcp47": "bg"
       },
       "speaker_claim": null,
       "wikitongues_classification": "Pomak",
@@ -37493,7 +37493,7 @@
       "standards": {
         "iso639_3": "wuu",
         "glottocode": "wuch1236",
-        "bcp47": "wuu-CN"
+        "bcp47": "wuu"
       },
       "speaker_claim": null,
       "wikitongues_classification": "Linhainese",
@@ -38606,7 +38606,7 @@
       "standards": {
         "iso639_3": "wuu",
         "glottocode": "shan1293",
-        "bcp47": "wuu-CN"
+        "bcp47": "wuu"
       },
       "speaker_claim": null,
       "wikitongues_classification": "Shanghainese",
@@ -39062,7 +39062,7 @@
       "standards": {
         "iso639_3": "gul",
         "glottocode": "gull1241",
-        "bcp47": "gul-US"
+        "bcp47": "gul"
       },
       "speaker_claim": null,
       "wikitongues_classification": "Seminole Creole",
@@ -49877,7 +49877,7 @@
       "standards": {
         "iso639_3": "gul",
         "glottocode": "gull1241",
-        "bcp47": "gul-US"
+        "bcp47": "gul"
       },
       "speaker_claim": null,
       "wikitongues_classification": "Gullah",
@@ -52794,7 +52794,7 @@
       "standards": {
         "iso639_3": "cmn",
         "glottocode": "nort3283",
-        "bcp47": "cmn"
+        "bcp47": "cmn-CN"
       },
       "speaker_claim": null,
       "wikitongues_classification": "Mandarin",
@@ -53078,7 +53078,7 @@
       "standards": {
         "iso639_3": "cmn",
         "glottocode": "nort3283",
-        "bcp47": "cmn"
+        "bcp47": "cmn-CN"
       },
       "speaker_claim": null,
       "wikitongues_classification": "Mandarin",
@@ -53127,7 +53127,7 @@
       "standards": {
         "iso639_3": "cmn",
         "glottocode": "nort3283",
-        "bcp47": "cmn"
+        "bcp47": "cmn-CN"
       },
       "speaker_claim": null,
       "wikitongues_classification": "Mandarin",
@@ -53848,7 +53848,7 @@
       "standards": {
         "iso639_3": "gul",
         "glottocode": "gull1241",
-        "bcp47": "gul-US"
+        "bcp47": "gul"
       },
       "speaker_claim": null,
       "wikitongues_classification": "Gullah",
@@ -53897,7 +53897,7 @@
       "standards": {
         "iso639_3": "gul",
         "glottocode": "gull1241",
-        "bcp47": "gul-US"
+        "bcp47": "gul"
       },
       "speaker_claim": null,
       "wikitongues_classification": "Gullah",
@@ -53946,7 +53946,7 @@
       "standards": {
         "iso639_3": "gul",
         "glottocode": "gull1241",
-        "bcp47": "gul-US"
+        "bcp47": "gul"
       },
       "speaker_claim": null,
       "wikitongues_classification": "Gullah",
