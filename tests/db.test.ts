@@ -30,10 +30,10 @@ describe('WikitonguesDB API', () => {
     const vid = db.get('nXBPa_wb3dM');
     expect(vid).not.toBeNull();
     expect(vid!.id).toBe('nXBPa_wb3dM');
-    expect(vid!.primaryLanguage.iso639_3).toBe('quz');
-    expect(vid!.primaryLanguage.name).toBe('Cusco Quechua');
+    expect(vid!.primaryLanguage.iso639_3).toBe('quh');
+    expect(vid!.primaryLanguage.name).toBe('Quechua');
     expect(vid!.embedUrl).toBe('https://www.youtube.com/embed/nXBPa_wb3dM');
-    expect(vid!.provenance.countryName).toContain('Peru');
+    expect(vid!.provenance.countryName).toContain('Bolivia');
     expect(vid!.durationFormatted).toBe('19:42');
 
     // Test non-existent ID
@@ -42,12 +42,12 @@ describe('WikitonguesDB API', () => {
   });
 
   it('should lookup by ISO 639-3 and BCP 47', () => {
-    // Cusco Quechua (quz)
-    const queByIso = db.getByIso('quz');
+    // South Bolivian Quechua (quh)
+    const queByIso = db.getByIso('quh');
     expect(queByIso.length).toBeGreaterThan(0);
     expect(queByIso.ids).toContain('nXBPa_wb3dM');
 
-    const queByBcp = db.getByBcp47('quz');
+    const queByBcp = db.getByBcp47('quh');
     expect(queByBcp.length).toBeGreaterThan(0);
 
     // Igbo (ibo / ig)
@@ -112,7 +112,7 @@ describe('WikitonguesDB API', () => {
   });
 
   it('should lookup by Glottocode, including dialect nodes through their parent language', () => {
-    const queByGlotto = db.getByGlottocode('cusc1236');
+    const queByGlotto = db.getByGlottocode('sout2991');
     expect(queByGlotto.length).toBeGreaterThan(0);
     expect(queByGlotto.ids).toContain('nXBPa_wb3dM');
 
@@ -143,11 +143,13 @@ describe('WikitonguesDB API', () => {
     expect(brazilian.bcp47).toBe('pt-BR');
     expect(brazilian.glottocode).toBe('braz1246');
 
-    const cusco = db.get('nXBPa_wb3dM')!.primaryLanguage;
-    expect(cusco.standards.glottolog).toMatchObject({ code: 'cusc1236', level: 'language' });
-    expect(cusco.standards.bcp47.tag).toBe('quz');
+    const bolivianQuechua = db.get('nXBPa_wb3dM')!.primaryLanguage;
+    expect(bolivianQuechua.standards.iso639_3.code).toBe('quh');
+    expect(bolivianQuechua.standards.glottolog).toMatchObject({ code: 'sout2991', level: 'language' });
+    expect(bolivianQuechua.standards.bcp47.tag).toBe('quh');
 
     const arberesh = db.get('lstcnY-UXbs')!.primaryLanguage;
+    expect(arberesh.wikitonguesClassification).toBe('Arbëresh');
     expect(arberesh.standards.bcp47.tag).toBe('aae'); // no region: Arbëreshë is only spoken in Italy
     expect(arberesh.autonym).toBe('Arbërisht');
 
@@ -157,6 +159,7 @@ describe('WikitonguesDB API', () => {
     expect(jerriais.standards.iso639_3.code).toBe('nrf');
 
     const valencian = db.get('mygnGGT679A')!.primaryLanguage;
+    expect(valencian.standards.glottolog).toMatchObject({ code: 'vale1252', level: 'dialect', parentLanguageId: 'stan1289' });
     expect(valencian.standards.bcp47).toMatchObject({ tag: 'ca-valencia', variantSubtags: ['valencia'] });
     expect(valencian.standards.bcp47.regionSubtag).toBeUndefined();
 
@@ -242,7 +245,7 @@ describe('WikitonguesDB API', () => {
     const centralKurdish = db.findByLanguage('Central Kurdish');
     expect(centralKurdish.ids).toContain('mORCaQbggIo');
 
-    // Glottolog node name: Cocama-Cocamilla (Wikitongues says "Kukama")
+    // ISO reference name: Cocama-Cocamilla (Wikitongues says "Kukama", Glottolog dialect is "Cocama")
     const kukama = db.findByLanguage('Cocama-Cocamilla');
     expect(kukama.length).toBeGreaterThan(0);
     expect(kukama.ids).toContain('cxiGMkEZvKQ');
