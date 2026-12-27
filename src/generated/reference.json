@@ -6,6 +6,13 @@
    "type": "L",
    "invertedName": "Albanian, Arbëreshë"
   },
+  "abk": {
+   "name": "Abkhazian",
+   "scope": "I",
+   "type": "L",
+   "part1": "ab",
+   "invertedName": "Abkhazian"
+  },
   "abs": {
    "name": "Ambonese Malay",
    "scope": "I",
@@ -202,12 +209,6 @@
    "scope": "I",
    "type": "L",
    "invertedName": "Bikol, Central"
-  },
-  "bdy": {
-   "name": "Bandjalang",
-   "scope": "I",
-   "type": "L",
-   "invertedName": "Bandjalang"
   },
   "bei": {
    "name": "Bekati'",
@@ -1257,6 +1258,12 @@
    "type": "L",
    "part1": "kk",
    "invertedName": "Kazakh"
+  },
+  "kbd": {
+   "name": "Kabardian",
+   "scope": "I",
+   "type": "L",
+   "invertedName": "Kabardian"
   },
   "kbp": {
    "name": "Kabiyè",
@@ -2369,6 +2376,12 @@
    "type": "L",
    "invertedName": "Scots"
   },
+  "sdn": {
+   "name": "Gallurese Sardinian",
+   "scope": "I",
+   "type": "L",
+   "invertedName": "Sardinian, Gallurese"
+  },
   "sef": {
    "name": "Cebaara Senoufo",
    "scope": "I",
@@ -2442,6 +2455,12 @@
    "type": "L",
    "invertedName": "Swiss-Italian Sign Language"
   },
+  "sli": {
+   "name": "Lower Silesian",
+   "scope": "I",
+   "type": "L",
+   "invertedName": "Silesian, Lower"
+  },
   "slk": {
    "name": "Slovak",
    "scope": "I",
@@ -2509,12 +2528,6 @@
    "scope": "I",
    "type": "L",
    "invertedName": "Kosli"
-  },
-  "src": {
-   "name": "Logudorese Sardinian",
-   "scope": "I",
-   "type": "L",
-   "invertedName": "Sardinian, Logudorese"
   },
   "srn": {
    "name": "Sranan Tongo",
@@ -2609,6 +2622,12 @@
    "type": "L",
    "part1": "ta",
    "invertedName": "Tamil"
+  },
+  "taq": {
+   "name": "Tamasheq",
+   "scope": "I",
+   "type": "L",
+   "invertedName": "Tamasheq"
   },
   "tat": {
    "name": "Tatar",
@@ -2950,6 +2969,12 @@
    "type": "L",
    "invertedName": "Kaitag"
   },
+  "xjb": {
+   "name": "Minjungbal",
+   "scope": "I",
+   "type": "E",
+   "invertedName": "Minjungbal"
+  },
   "xki": {
    "name": "Kenyan Sign Language",
    "scope": "I",
@@ -3074,6 +3099,14 @@
    "macroarea": "Eurasia",
    "latitude": 43.692403000000006,
    "longitude": 40.8701525
+  },
+  "abkh1244": {
+   "name": "Abkhaz",
+   "level": "language",
+   "macroarea": "Eurasia",
+   "latitude": 43.056218,
+   "longitude": 41.159115,
+   "familyId": "abkh1242"
   },
   "achi1257": {
    "name": "Acehnese",
@@ -3330,6 +3363,15 @@
    "macroarea": "Africa;Eurasia;Papunesia;South America",
    "latitude": 18.021904113884965,
    "longitude": 122.05700483729152
+  },
+  "aust1314": {
+   "name": "Australian English",
+   "level": "dialect",
+   "macroarea": "Eurasia",
+   "latitude": 53,
+   "longitude": -1,
+   "familyId": "indo1319",
+   "parentLanguageId": "stan1293"
   },
   "avar1256": {
    "name": "Avar",
@@ -4417,6 +4459,14 @@
    "familyId": "indo1319",
    "parentLanguageId": "stan1290"
   },
+  "gall1276": {
+   "name": "Gallurese Sardinian",
+   "level": "language",
+   "macroarea": "Eurasia",
+   "latitude": 41.1131,
+   "longitude": 9.24279,
+   "familyId": "indo1319"
+  },
   "ganc1239": {
    "name": "Gan Chinese",
    "level": "language",
@@ -4927,6 +4977,14 @@
    "latitude": -19.688,
    "longitude": 20.7673,
    "familyId": "kxaa1236"
+  },
+  "kaba1278": {
+   "name": "Kabardian",
+   "level": "language",
+   "macroarea": "Eurasia",
+   "latitude": 43.5082,
+   "longitude": 43.3918,
+   "familyId": "abkh1242"
   },
   "kabi1261": {
    "name": "Kabiyé",
@@ -5471,14 +5529,6 @@
    "longitude": 23.9601,
    "familyId": "indo1319"
   },
-  "logu1236": {
-   "name": "Logudorese Sardinian",
-   "level": "language",
-   "macroarea": "Eurasia",
-   "latitude": 40.49,
-   "longitude": 9.09957,
-   "familyId": "indo1319"
-  },
   "lojb1234": {
    "name": "Lojban",
    "level": "language",
@@ -5515,6 +5565,14 @@
    "macroarea": "North America",
    "latitude": 30.0412,
    "longitude": -90.7475,
+   "familyId": "indo1319"
+  },
+  "lowe1388": {
+   "name": "Lower Silesian",
+   "level": "language",
+   "macroarea": "Eurasia",
+   "latitude": 50.6963,
+   "longitude": 15.9667,
    "familyId": "indo1319"
   },
   "lozi1239": {
@@ -5772,14 +5830,6 @@
    "longitude": -99.5564,
    "familyId": "otom1299"
   },
-  "midd1357": {
-   "name": "Middle Clarence Bandjalang",
-   "level": "language",
-   "macroarea": "Australia",
-   "latitude": -29.042737,
-   "longitude": 152.780249,
-   "familyId": "pama1250"
-  },
   "mina1268": {
    "name": "Minangkabau",
    "level": "language",
@@ -6026,6 +6076,15 @@
    "latitude": -15.6014,
    "longitude": -175.64,
    "familyId": "aust1307"
+  },
+  "norm1245": {
+   "name": "Normand",
+   "level": "dialect",
+   "macroarea": "Eurasia",
+   "latitude": 49.081,
+   "longitude": -0.6591,
+   "familyId": "indo1319",
+   "parentLanguageId": "stan1290"
   },
   "nort2626": {
    "name": "Northern Frisian",
@@ -6316,6 +6375,15 @@
    "latitude": 44.1415,
    "longitude": 6.82979,
    "familyId": "indo1319"
+  },
+  "oldz1234": {
+   "name": "Old Zipser",
+   "level": "dialect",
+   "macroarea": "Eurasia",
+   "latitude": 50.6963,
+   "longitude": 15.9667,
+   "familyId": "indo1319",
+   "parentLanguageId": "lowe1388"
   },
   "oriy1255": {
    "name": "Odia",
@@ -7297,6 +7365,14 @@
    "longitude": 68.5549,
    "familyId": "indo1319"
   },
+  "tama1365": {
+   "name": "Tamasheq",
+   "level": "language",
+   "macroarea": "Africa",
+   "latitude": 14.2038,
+   "longitude": -2.41269,
+   "familyId": "afro1255"
+  },
   "tami1289": {
    "name": "Tamil",
    "level": "language",
@@ -7565,6 +7641,14 @@
    "latitude": 51.7,
    "longitude": 94.36667,
    "familyId": "turk1311"
+  },
+  "twee1234": {
+   "name": "Tweed-Albert",
+   "level": "language",
+   "macroarea": "Australia",
+   "latitude": -28.028726,
+   "longitude": 153.286993,
+   "familyId": "pama1250"
   },
   "twen1241": {
    "name": "Twents",
@@ -7903,6 +7987,15 @@
    "longitude": 17.5193,
    "familyId": "sign1238"
   },
+  "yugu1249": {
+   "name": "Yugumbir",
+   "level": "dialect",
+   "macroarea": "Australia",
+   "latitude": -28.028726,
+   "longitude": 153.286993,
+   "familyId": "pama1250",
+   "parentLanguageId": "twee1234"
+  },
   "zamb1239": {
    "name": "Zambian Sign Language",
    "level": "language",
@@ -7957,6 +8050,10 @@
    "aae": {
     "description": "Arbëreshë Albanian",
     "macrolanguage": "sq"
+   },
+   "ab": {
+    "description": "Abkhazian",
+    "suppressScript": "Cyrl"
    },
    "abs": {
     "description": "Ambonese Malay"
@@ -8069,9 +8166,6 @@
    "bcl": {
     "description": "Central Bikol",
     "macrolanguage": "bik"
-   },
-   "bdy": {
-    "description": "Bandjalang"
    },
    "be": {
     "description": "Belarusian",
@@ -8623,6 +8717,9 @@
    },
    "kam": {
     "description": "Kamba (Kenya)"
+   },
+   "kbd": {
+    "description": "Kabardian"
    },
    "kbp": {
     "description": "Kabiyè"
@@ -9232,6 +9329,10 @@
    "sd": {
     "description": "Sindhi"
    },
+   "sdn": {
+    "description": "Gallurese Sardinian",
+    "macrolanguage": "sc"
+   },
    "se": {
     "description": "Northern Sami"
    },
@@ -9281,6 +9382,9 @@
    "slf": {
     "description": "Swiss-Italian Sign Language"
    },
+   "sli": {
+    "description": "Lower Silesian"
+   },
    "sm": {
     "description": "Samoan",
     "suppressScript": "Latn"
@@ -9302,10 +9406,6 @@
    "sr": {
     "description": "Serbian",
     "macrolanguage": "sh"
-   },
-   "src": {
-    "description": "Logudorese Sardinian",
-    "macrolanguage": "sc"
    },
    "srn": {
     "description": "Sranan Tongo"
@@ -9352,6 +9452,10 @@
    },
    "taj": {
     "description": "Eastern Tamang"
+   },
+   "taq": {
+    "description": "Tamasheq",
+    "macrolanguage": "tmh"
    },
    "tcs": {
     "description": "Torres Strait Creole; Yumplatok"
@@ -9530,6 +9634,9 @@
    "xdq": {
     "description": "Kaitag"
    },
+   "xjb": {
+    "description": "Minjungbal"
+   },
    "xki": {
     "description": "Kenyan Sign Language"
    },
@@ -9606,6 +9713,9 @@
    },
    "ao": {
     "description": "Angola"
+   },
+   "au": {
+    "description": "Australia"
    },
    "be": {
     "description": "Belgium"

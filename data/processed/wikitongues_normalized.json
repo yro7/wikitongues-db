@@ -8,12 +8,12 @@
     "content_type": "fellowship_doc",
     "primary_language": {
       "standards": {
-        "iso639_3": "quz",
-        "glottocode": "cusc1236",
-        "bcp47": "quz"
+        "iso639_3": "quh",
+        "glottocode": "sout2991",
+        "bcp47": "quh"
       },
       "speaker_claim": null,
-      "wikitongues_classification": "Cusco Quechua",
+      "wikitongues_classification": "Quechua",
       "wikitongues_lineage": null,
       "autonym": "Qhichwa"
     },
@@ -22,12 +22,12 @@
       {
         "name": "Nicaela León Coico",
         "role": "fellow_activist",
-        "origin": "Peru"
+        "origin": "Bolivia"
       }
     ],
     "provenance": {
-      "country_code": "PE",
-      "country_name": "Peru",
+      "country_code": "BO",
+      "country_name": "Bolivia",
       "region": null,
       "city": null,
       "recorded_by": "Wikitongues",
@@ -3182,7 +3182,19 @@
       "wikitongues_lineage": null,
       "autonym": "沖縄口 / Uchinaaguchi"
     },
-    "additional_languages": [],
+    "additional_languages": [
+      {
+        "standards": {
+          "iso639_3": "jpn",
+          "glottocode": "nucl1643",
+          "bcp47": "ja"
+        },
+        "speaker_claim": null,
+        "wikitongues_classification": "Japanese",
+        "wikitongues_lineage": null,
+        "autonym": "日本語"
+      }
+    ],
     "speakers": [
       {
         "name": "Gijs",
@@ -8151,9 +8163,9 @@
     "content_type": "oral_history",
     "primary_language": {
       "standards": {
-        "iso639_3": "nrf",
-        "glottocode": "jerr1238",
-        "bcp47": "nrf-FR"
+        "iso639_3": "fra",
+        "glottocode": "norm1245",
+        "bcp47": "fr"
       },
       "speaker_claim": null,
       "wikitongues_classification": "Cauchois",
@@ -9831,7 +9843,19 @@
       "wikitongues_lineage": null,
       "autonym": "Noongar"
     },
-    "additional_languages": [],
+    "additional_languages": [
+      {
+        "standards": {
+          "iso639_3": "eng",
+          "glottocode": "aust1314",
+          "bcp47": "en-AU"
+        },
+        "speaker_claim": null,
+        "wikitongues_classification": "Australian English",
+        "wikitongues_lineage": null,
+        "autonym": "English"
+      }
+    ],
     "speakers": [
       {
         "name": "Ingrid",
@@ -12303,9 +12327,9 @@
     "content_type": "oral_history",
     "primary_language": {
       "standards": {
-        "iso639_3": "bdy",
-        "glottocode": "midd1357",
-        "bcp47": "bdy"
+        "iso639_3": "xjb",
+        "glottocode": "yugu1249",
+        "bcp47": "xjb"
       },
       "speaker_claim": null,
       "wikitongues_classification": "Yugambeh",
@@ -14506,9 +14530,9 @@
     "content_type": "oral_history",
     "primary_language": {
       "standards": {
-        "iso639_3": "bar",
-        "glottocode": "bava1246",
-        "bcp47": "bar-RO"
+        "iso639_3": "sli",
+        "glottocode": "oldz1234",
+        "bcp47": "sli"
       },
       "speaker_claim": null,
       "wikitongues_classification": "Zipser German",
@@ -18480,7 +18504,30 @@
       "wikitongues_lineage": null,
       "autonym": "Адыгабзэ"
     },
-    "additional_languages": [],
+    "additional_languages": [
+      {
+        "standards": {
+          "iso639_3": "abk",
+          "glottocode": "abkh1244",
+          "bcp47": "ab"
+        },
+        "speaker_claim": null,
+        "wikitongues_classification": "Abkhaz",
+        "wikitongues_lineage": null,
+        "autonym": "Аԥсшәа"
+      },
+      {
+        "standards": {
+          "iso639_3": "kbd",
+          "glottocode": "kaba1278",
+          "bcp47": "kbd"
+        },
+        "speaker_claim": null,
+        "wikitongues_classification": "Kabardian",
+        "wikitongues_lineage": null,
+        "autonym": "Адыгэбзэ"
+      }
+    ],
     "speakers": [
       {
         "name": "Yenal",
@@ -21991,14 +22038,14 @@
     "content_type": "oral_history",
     "primary_language": {
       "standards": {
-        "iso639_3": "src",
-        "glottocode": "logu1236",
-        "bcp47": "src"
+        "iso639_3": "sdn",
+        "glottocode": "gall1276",
+        "bcp47": "sdn"
       },
       "speaker_claim": null,
       "wikitongues_classification": "Sardinian",
       "wikitongues_lineage": null,
-      "autonym": "Sardu logudoresu"
+      "autonym": "Gadduresu"
     },
     "additional_languages": [],
     "speakers": [
@@ -38205,6 +38252,17 @@
         "wikitongues_classification": "Hassaniya Arabic",
         "wikitongues_lineage": null,
         "autonym": "الحسانية"
+      },
+      {
+        "standards": {
+          "iso639_3": "taq",
+          "glottocode": "tama1365",
+          "bcp47": "taq"
+        },
+        "speaker_claim": null,
+        "wikitongues_classification": "Tamazight",
+        "wikitongues_lineage": null,
+        "autonym": "ⵜⴰⵎⴰⵛⵇ"
       }
     ],
     "speakers": [
