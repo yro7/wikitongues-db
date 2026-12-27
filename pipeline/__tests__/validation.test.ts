@@ -28,7 +28,7 @@ describe('Dataset Integrity & Strict Linguistic Validation', () => {
   const jsonlPath = path.join(rootDir, 'data/processed/wikitongues_normalized.jsonl');
   const jsonPath = path.join(rootDir, 'data/processed/wikitongues_normalized.json');
 
-  const EXPECTED_RECORDS = 913;
+  const EXPECTED_RECORDS = 914;
 
   /** Generic qualifiers alone do not attest a particular dialect or region. */
   const GLOTTO_GENERIC_TOKENS = new Set(['standard', 'nuclear', 'proper', 'modern', 'classical']);

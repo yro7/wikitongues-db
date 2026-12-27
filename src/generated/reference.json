@@ -1110,6 +1110,12 @@
    "part1": "ig",
    "invertedName": "Igbo"
   },
+  "igl": {
+   "name": "Igala",
+   "scope": "I",
+   "type": "L",
+   "invertedName": "Igala"
+  },
   "ilb": {
    "name": "Ila",
    "scope": "I",
@@ -4745,6 +4751,14 @@
    "latitude": 63.4837,
    "longitude": -19.0212,
    "familyId": "indo1319"
+  },
+  "igal1242": {
+   "name": "Igala",
+   "level": "language",
+   "macroarea": "Africa",
+   "latitude": 7.34325,
+   "longitude": 7.17974,
+   "familyId": "atla1278"
   },
   "ilaa1246": {
    "name": "Ila",
@@ -8551,6 +8565,9 @@
    },
    "ig": {
     "description": "Igbo"
+   },
+   "igl": {
+    "description": "Igala"
    },
    "ilb": {
     "description": "Ila"
