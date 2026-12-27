@@ -28,6 +28,7 @@ import {
 } from '../../shared/reference_parsers';
 import { VideoData, LanguageData, Iso639_3Entry } from '../../src/types';
 import { ReferenceHydrator } from '../../src/hydrator';
+import { isDocumentedOntologyDivergence } from '../lib/ontology_divergences';
 
 const ROOT_DIR = path.resolve(__dirname, '../..');
 const JSON_PATH = path.join(ROOT_DIR, 'data/processed/wikitongues_normalized.json');
@@ -110,9 +111,7 @@ function validateLanguage(
   // Hierarchy cross-check
   const glottoIso = glottologIsoCode(glottoRow, glottolog);
   if (glottoIso && glottoIso !== isoCode) {
-    // Judeo-Shirazi is classified under Southwestern Fars by Glottolog and
-    // Judeo-Persian by ISO. This specific correspondence is the sole exception.
-    if (!(isoCode === 'jpr' && glottoCode === 'jude1270' && glottoIso === 'fay')) {
+    if (!isDocumentedOntologyDivergence(isoCode, glottoCode, glottoIso)) {
       throw new Error(
         `[${recordId}] Ontology mismatch: Glottocode '${glottoCode}' belongs to ISO '${glottoIso}', but record declared ISO '${isoCode}'.`
       );
